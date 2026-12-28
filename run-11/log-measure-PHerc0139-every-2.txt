@@ -1,0 +1,26 @@
+PHerc0139 242573 places with a number set by hand, whole
+PHerc0139: brightness 75, body found on 99.3% of the rays, mask edge beyond it by 40 voxels (median)
+  brightness of air outside 40, commonest dark value inside 41
+  heart of the scroll beside the centre line by 46 voxels (median), 108 (90 %)
+  air 40, sense -1: 84% of 44 slices, -2.9 sheets a slice, 4.7 deviations
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/runner/work/scroll-shells/scroll-shells/scrollshells/__main__.py", line 3, in <module>
+    main()
+    ~~~~^^
+  File "/home/runner/work/scroll-shells/scroll-shells/scrollshells/cli.py", line 29, in main
+    report.study(args.scroll, folder, os.path.join(args.out, args.scroll), args.every)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/scroll-shells/scroll-shells/scrollshells/report.py", line 108, in study
+    picture.pictures(name, p.z[rows], p.centre[rows], rows_, os.path.join(out, "pictures"))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/scroll-shells/scroll-shells/scrollshells/picture.py", line 65, in pictures
+    files.imsave(os.path.join(out, f"slice-{z[n]}.png"), np.clip(slice_picture(s, ct, z[n], centre[n], shells, step=small), 0, 1))
+                                                                 ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/scroll-shells/scroll-shells/scrollshells/picture.py", line 37, in slice_picture
+    level = ct[scroll.level + int(np.log2(step))]
+            ~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+IndexError: list index out of range
+  mass of one winding, inner middle outer third: [466. 453. 470.], disagreement per sheet 0.0114
+{"scroll": "PHerc0139", "volume": "20260102150214", "sense": -1, "sense_votes": 0.841, "slices": 577, "shell_filled": 0.54, "sense_deviations": 4.7, "number": {"count": 141091, "p10": 60.9, "median": 98.89, "p90": 124.22}, "weighed": {"count": 141091, "p10": 65.83, "median": 104.84, "p90": 132.76}, "density": {"count": 141091, "p10": 63.69, "median": 103.75, "p90": 134.91}, "weight": {"count": 141091, "p10": 65.54, "median": 105.85, "p90": 137.07}, "count_number": [102.75, 0.21], "count_weighed": [109.0, 0.16], "count_density": [108.75, 0.18], "anchors": {"sheets": {"all": {"count": 107652, "p10": -0.83, "median": 1.37, "p90": 4.57}, "by winding": {"20+": {"count": 22856, "p10": 0.7, "median": 2.21, "p90": 5.49}, "30+": {"count": 28344, "p10": -0.13, "median": 1.56, "p90": 4.54}, "40+": {"count": 30134, "p10": -1.18, "median": 0.89, "p90": 2.82}, "50+": {"count": 26318, "p10": -1.67, "median": 0.61, "p90": 5.14}}}, "weighed": {"all": {"count": 107652, "p10": -2.14, "median": 1.82, "p90": 12.18}, "by winding": {"20+": {"count": 22856, "p10": -0.92, "median": 2.45, "p90": 16.54}, "30+": {"count": 28344, "p10": -1.86, "median": 1.52, "p90": 10.61}, "40+": {"count": 30134, "p10": -2.88, "median": 1.06, "p90": 7.06}, "50+": {"count": 26318, "p10": -2.54, "median": 2.59, "p90": 19.24}}}, "density": {"all": {"count": 121189, "p10": 0.53, "median": 4.35, "p90": 9.0}, "by winding": {"20+": {"count": 25779, "p10": 1.14, "median": 4.31, "p90": 8.65}, "30+": {"count": 31879, "p10": 0.8, "median": 4.3, "p90": 8.37}, "40+": {"count": 33752, "p10": 0.1, "median": 4.08, "p90": 8.2}, "50+": {"count": 29779, "p10": 0.13, "median": 4.84, "p90": 10.92}}}, "weight": {"all": {"count": 121189, "p10": -3.57, "median": 2.53, "p90": 14.33}, "by winding": {"20+": {"count": 25779, "p10": -2.21, "median": 2.87, "p90": 16.85}, "30+": {"count": 31879, "p10": -3.46, "median": 2.18, "p90": 12.42}, "40+": {"count": 33752, "p10": -4.21, "median": 1.72, "p90": 10.25}, "50+": {"count": 29779, "p10": -4.15, "median": 3.88, "p90": 20.36}}}}}

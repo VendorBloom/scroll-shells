@@ -1,0 +1,51 @@
+{
+ "places": 3000,
+ "air": 50,
+ "papyrus": 131.0,
+ "no_papyrus_on_line": 6,
+ "shells": {
+  "ours": {
+   "places": 2994,
+   "papyrus_inside": [
+    0.2,
+    0.33,
+    0.73
+   ],
+   "papyrus_outside": [
+    0.13,
+    0.27,
+    0.53
+   ],
+   "to_outermost_papyrus": [
+    1.5,
+    4.5,
+    9.5
+   ],
+   "middle_distance": 4.5,
+   "within_one_winding": 0.926
+  },
+  "mask": {
+   "places": 2994,
+   "papyrus_inside": [
+    0.0,
+    0.0,
+    0.33
+   ],
+   "papyrus_outside": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "to_outermost_papyrus": [
+    -103.2,
+    -42.0,
+    -8.5
+   ],
+   "middle_distance": 42.0,
+   "within_one_winding": 0.157,
+   "better_than_ours": 0.048,
+   "as_good": 0.052
+  }
+ },
+ "pass": true
+}

@@ -1,0 +1,9 @@
+PHerc1447 0 places with a number set by hand, none
+PHerc1447: brightness 93, body found on 96.7% of the rays, mask edge beyond it by 52 voxels (median)
+  brightness of air outside 52, commonest dark value inside 54
+  heart of the scroll beside the centre line by 150 voxels (median), 160 (90 %)
+  air 52, sense -1: 55% of 44 slices, -0.8 sheets a slice, 1.6 deviations
+/home/runner/work/scroll-shells/scroll-shells/scrollshells/report.py:62: RuntimeWarning: All-NaN slice encountered
+  "by_height": [[int(p.z[rows[k]])] + [round(float(np.nanmedian(got[w][k:k + 12])), 1) for w in ("number", "weighed", "density", "weight", "shell")]
+  mass of one winding, inner middle outer third: [636. 595. 605.], disagreement per sheet 0.0154
+{"scroll": "PHerc1447", "volume": "20250521151220", "sense": -1, "sense_votes": 0.545, "slices": 85, "shell_filled": 0.155, "sense_deviations": 1.6, "number": {"count": 34709, "p10": 82.54, "median": 105.36, "p90": 146.54}, "weighed": {"count": 34709, "p10": 88.4, "median": 109.88, "p90": 149.47}, "density": {"count": 34709, "p10": 85.98, "median": 115.54, "p90": 161.21}, "weight": {"count": 34709, "p10": 82.72, "median": 110.9, "p90": 155.79}}

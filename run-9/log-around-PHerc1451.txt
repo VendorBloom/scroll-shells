@@ -1,0 +1,1 @@
+{"scroll": "PHerc1451", "slices": 414, "windings_gained": [1.542, 0.306], "zones": [[2.156, 0.29], [1.225, 0.38], [-3.823, 1.23]], "slices_same_sign": 0.789}

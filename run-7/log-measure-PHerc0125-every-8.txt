@@ -1,0 +1,5 @@
+PHerc0125 0 places with a number set by hand, none
+PHerc0125: brightness 96, body found on 100.0% of the rays, mask edge beyond it by 40 voxels (median)
+  air 94, sense +1: 59% of 44 slices, +0.2 sheets a slice, 0.6 deviations
+  mass of one winding, inner middle outer third: [123. 135.  68.], disagreement per sheet 0.0154
+{"scroll": "PHerc0125", "volume": "20250821151825", "sense": 1, "sense_votes": 0.591, "slices": 72, "shell_filled": 0.279, "sense_deviations": 0.6, "number": {"count": 32666, "p10": 127.13, "median": 145.64, "p90": 173.06}, "weighed": {"count": 32666, "p10": 63.3, "median": 126.7, "p90": 188.8}, "density": {"count": 32666, "p10": 125.73, "median": 150.3, "p90": 190.0}, "weight": {"count": 32666, "p10": 51.29, "median": 124.93, "p90": 203.18}}

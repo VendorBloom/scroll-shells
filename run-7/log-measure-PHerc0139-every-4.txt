@@ -1,0 +1,26 @@
+PHerc0139 242573 places with a number set by hand, whole
+PHerc0139: brightness 75, body found on 99.3% of the rays, mask edge beyond it by 40 voxels (median)
+  air 41, sense -1: 86% of 44 slices, -2.9 sheets a slice, 4.6 deviations
+/home/runner/work/scroll-shells/scroll-shells/scrollshells/report.py:62: RuntimeWarning: All-NaN slice encountered
+  "by_height": [[int(p.z[rows[k]])] + [round(float(np.nanmedian(got[w][k:k + 12])), 1) for w in ("number", "weighed", "density", "weight", "shell")]
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/runner/work/scroll-shells/scroll-shells/scrollshells/__main__.py", line 3, in <module>
+    main()
+    ~~~~^^
+  File "/home/runner/work/scroll-shells/scroll-shells/scrollshells/cli.py", line 26, in main
+    report.study(args.scroll, folder, os.path.join(args.out, args.scroll), args.every)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/scroll-shells/scroll-shells/scrollshells/report.py", line 83, in study
+    picture.pictures(name, p.z[rows], p.centre[rows], rows_, os.path.join(out, "pictures"))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/scroll-shells/scroll-shells/scrollshells/picture.py", line 65, in pictures
+    files.imsave(os.path.join(out, f"slice-{z[n]}.png"), np.clip(slice_picture(s, ct, z[n], centre[n], shells, step=small), 0, 1))
+                                                                 ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/scroll-shells/scroll-shells/scrollshells/picture.py", line 37, in slice_picture
+    level = ct[scroll.level + int(np.log2(step))]
+            ~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+IndexError: list index out of range
+  mass of one winding, inner middle outer third: [455. 442. 459.], disagreement per sheet 0.0111
+{"scroll": "PHerc0139", "volume": "20260102150214", "sense": -1, "sense_votes": 0.864, "slices": 145, "shell_filled": 0.161, "sense_deviations": 4.6, "number": {"count": 48198, "p10": 57.94, "median": 94.46, "p90": 121.65}, "weighed": {"count": 48198, "p10": 63.14, "median": 102.26, "p90": 131.97}, "density": {"count": 48198, "p10": 61.39, "median": 100.1, "p90": 131.72}, "weight": {"count": 48198, "p10": 63.47, "median": 103.87, "p90": 136.61}, "anchors": {"sheets": {"all": {"count": 53347, "p10": -1.37, "median": 0.8, "p90": 3.8}, "by winding": {"20+": {"count": 11254, "p10": 0.24, "median": 1.72, "p90": 4.43}, "30+": {"count": 14052, "p10": -0.65, "median": 1.03, "p90": 3.97}, "40+": {"count": 14999, "p10": -1.67, "median": 0.22, "p90": 2.42}, "50+": {"count": 13042, "p10": -2.15, "median": -0.08, "p90": 3.78}}}, "weighed": {"all": {"count": 53347, "p10": -3.19, "median": 0.97, "p90": 11.62}, "by winding": {"20+": {"count": 11254, "p10": -1.82, "median": 1.6, "p90": 13.14}, "30+": {"count": 14052, "p10": -2.79, "median": 0.79, "p90": 10.54}, "40+": {"count": 14999, "p10": -4.19, "median": 0.17, "p90": 6.17}, "50+": {"count": 13042, "p10": -3.53, "median": 1.72, "p90": 16.6}}}, "density": {"all": {"count": 60153, "p10": -0.21, "median": 3.94, "p90": 8.35}, "by winding": {"20+": {"count": 12727, "p10": 0.58, "median": 4.01, "p90": 7.67}, "30+": {"count": 15856, "p10": 0.1, "median": 3.99, "p90": 7.76}, "40+": {"count": 16819, "p10": -0.82, "median": 3.61, "p90": 7.93}, "50+": {"count": 14751, "p10": -0.52, "median": 4.21, "p90": 9.94}}}, "weight": {"all": {"count": 60153, "p10": -4.78, "median": 1.78, "p90": 13.63}, "by winding": {"20+": {"count": 12727, "p10": -3.37, "median": 2.02, "p90": 14.32}, "30+": {"count": 15856, "p10": -4.67, "median": 1.44, "p90": 12.28}, "40+": {"count": 16819, "p10": -5.6, "median": 0.9, "p90": 10.17}, "50+": {"count": 14751, "p10": -5.11, "median": 3.31, "p90": 18.56}}}}}

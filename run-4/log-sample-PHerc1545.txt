@@ -1,0 +1,9 @@
+Scroll(name='PHerc1545', volume='20250821151648', level=0, um=9.362, shape=(20961, 7506, 7506), prediction='PHerc1545/representations/predictions/surfaces/20250821151648-surface-20260413222639-surface-m7-L0-th0.2.zarr/', lasagna='PHerc1545/representations/predictions/lasagna/20250821151648-lasagna-20260419180421/', ct='PHerc1545/volumes/20250821151648-9.362um-1.2m-113keV-masked.zarr/', axis_from='herculaneum-umbilici (Alexey Drobkov, MIT)')
+sheet (20961, 7506, 7506) (192, 192, 192), density (5241, 1877, 1877) (32, 32, 32) unit 0.001, ct (5241, 1877, 1877) (128, 128, 128) uint8, centre line z 1584 to 20600, 214 points
+  1 of 101 layers, 10 s
+  21 of 101 layers, 162 s
+  41 of 101 layers, 282 s
+  61 of 101 layers, 376 s
+  81 of 101 layers, 487 s
+  101 of 101 layers, 566 s
+599 slices, reach 5624, scroll out to 3960, 685 MB, 567 s

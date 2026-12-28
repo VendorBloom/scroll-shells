@@ -1,0 +1,10148 @@
+{
+"PHerc0332/representations/predictions/surfaces/20251211183505-surface-20260413222639-surface-m7-L2-th0.2.zarr/": {
+"zattrs": {
+"multiscales": [
+{
+"axes": [
+{
+"name": "z",
+"type": "space"
+},
+{
+"name": "y",
+"type": "space"
+},
+{
+"name": "x",
+"type": "space"
+}
+],
+"datasets": [
+{
+"coordinateTransformations": [
+{
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"type": "scale"
+}
+],
+"path": "0"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+2.0,
+2.0,
+2.0
+],
+"type": "scale"
+}
+],
+"path": "1"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+4.0,
+4.0,
+4.0
+],
+"type": "scale"
+}
+],
+"path": "2"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+8.0,
+8.0,
+8.0
+],
+"type": "scale"
+}
+],
+"path": "3"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+16.0,
+16.0,
+16.0
+],
+"type": "scale"
+}
+],
+"path": "4"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+32.0,
+32.0,
+32.0
+],
+"type": "scale"
+}
+],
+"path": "5"
+}
+],
+"name": "/",
+"version": "0.4"
+}
+]
+},
+"0": {
+"shape": [
+8398,
+3941,
+3941
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"1": {
+"shape": [
+4199,
+1971,
+1971
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"2": {
+"shape": [
+2100,
+986,
+986
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"3": {
+"shape": [
+1050,
+493,
+493
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"4": {
+"shape": [
+525,
+247,
+247
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"5": {
+"shape": [
+263,
+124,
+124
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+}
+},
+"PHerc0846A/representations/predictions/surfaces/20260319102732-surface-20260413222639-surface-m7-L2-th0.2.zarr/": {
+"zattrs": {
+"multiscales": [
+{
+"axes": [
+{
+"name": "z",
+"type": "space"
+},
+{
+"name": "y",
+"type": "space"
+},
+{
+"name": "x",
+"type": "space"
+}
+],
+"datasets": [
+{
+"coordinateTransformations": [
+{
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"type": "scale"
+}
+],
+"path": "0"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+2.0,
+2.0,
+2.0
+],
+"type": "scale"
+}
+],
+"path": "1"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+4.0,
+4.0,
+4.0
+],
+"type": "scale"
+}
+],
+"path": "2"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+8.0,
+8.0,
+8.0
+],
+"type": "scale"
+}
+],
+"path": "3"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+16.0,
+16.0,
+16.0
+],
+"type": "scale"
+}
+],
+"path": "4"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+32.0,
+32.0,
+32.0
+],
+"type": "scale"
+}
+],
+"path": "5"
+}
+],
+"name": "/",
+"version": "0.4"
+}
+]
+},
+"0": {
+"shape": [
+3785,
+7397,
+7397
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"1": {
+"shape": [
+1893,
+3699,
+3699
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"2": {
+"shape": [
+947,
+1850,
+1850
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"3": {
+"shape": [
+474,
+925,
+925
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"4": {
+"shape": [
+237,
+463,
+463
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"5": {
+"shape": [
+119,
+232,
+232
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+}
+},
+"PHerc0846A/representations/predictions/surfaces/20250728152254-surface-20260413222639-surface-m7-L0-th0.2.zarr/": {
+"zattrs": {
+"multiscales": [
+{
+"axes": [
+{
+"name": "z",
+"type": "space"
+},
+{
+"name": "y",
+"type": "space"
+},
+{
+"name": "x",
+"type": "space"
+}
+],
+"datasets": [
+{
+"coordinateTransformations": [
+{
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"type": "scale"
+}
+],
+"path": "0"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+2.0,
+2.0,
+2.0
+],
+"type": "scale"
+}
+],
+"path": "1"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+4.0,
+4.0,
+4.0
+],
+"type": "scale"
+}
+],
+"path": "2"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+8.0,
+8.0,
+8.0
+],
+"type": "scale"
+}
+],
+"path": "3"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+16.0,
+16.0,
+16.0
+],
+"type": "scale"
+}
+],
+"path": "4"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+32.0,
+32.0,
+32.0
+],
+"type": "scale"
+}
+],
+"path": "5"
+}
+],
+"name": "/",
+"version": "0.4"
+}
+]
+},
+"0": {
+"shape": [
+14019,
+7726,
+7726
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"1": {
+"shape": [
+7010,
+3863,
+3863
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"2": {
+"shape": [
+3505,
+1932,
+1932
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"3": {
+"shape": [
+1753,
+966,
+966
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"4": {
+"shape": [
+877,
+483,
+483
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"5": {
+"shape": [
+439,
+242,
+242
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+}
+},
+"PHerc0175A/representations/predictions/surfaces/20250521115057-surface-20260413222639-surface-m7-L0-th0.2.zarr/": {
+"zattrs": {
+"multiscales": [
+{
+"axes": [
+{
+"name": "z",
+"type": "space"
+},
+{
+"name": "y",
+"type": "space"
+},
+{
+"name": "x",
+"type": "space"
+}
+],
+"datasets": [
+{
+"coordinateTransformations": [
+{
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"type": "scale"
+}
+],
+"path": "0"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+2.0,
+2.0,
+2.0
+],
+"type": "scale"
+}
+],
+"path": "1"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+4.0,
+4.0,
+4.0
+],
+"type": "scale"
+}
+],
+"path": "2"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+8.0,
+8.0,
+8.0
+],
+"type": "scale"
+}
+],
+"path": "3"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+16.0,
+16.0,
+16.0
+],
+"type": "scale"
+}
+],
+"path": "4"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+32.0,
+32.0,
+32.0
+],
+"type": "scale"
+}
+],
+"path": "5"
+}
+],
+"name": "/",
+"version": "0.4"
+}
+]
+},
+"0": {
+"shape": [
+12748,
+9363,
+9363
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"1": {
+"shape": [
+6374,
+4682,
+4682
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"2": {
+"shape": [
+3187,
+2341,
+2341
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"3": {
+"shape": [
+1594,
+1171,
+1171
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"4": {
+"shape": [
+797,
+586,
+586
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"5": {
+"shape": [
+399,
+293,
+293
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+}
+},
+"PHerc0500P2/representations/predictions/surfaces/20250526151718-surface-20260413222639-surface-m7-L2-th0.2.zarr/": {
+"zattrs": {
+"multiscales": [
+{
+"axes": [
+{
+"name": "z",
+"type": "space"
+},
+{
+"name": "y",
+"type": "space"
+},
+{
+"name": "x",
+"type": "space"
+}
+],
+"datasets": [
+{
+"coordinateTransformations": [
+{
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"type": "scale"
+}
+],
+"path": "0"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+2.0,
+2.0,
+2.0
+],
+"type": "scale"
+}
+],
+"path": "1"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+4.0,
+4.0,
+4.0
+],
+"type": "scale"
+}
+],
+"path": "2"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+8.0,
+8.0,
+8.0
+],
+"type": "scale"
+}
+],
+"path": "3"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+16.0,
+16.0,
+16.0
+],
+"type": "scale"
+}
+],
+"path": "4"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+32.0,
+32.0,
+32.0
+],
+"type": "scale"
+}
+],
+"path": "5"
+}
+],
+"name": "/",
+"version": "0.4"
+}
+]
+},
+"0": {
+"shape": [
+7024,
+4553,
+4553
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"1": {
+"shape": [
+3512,
+2277,
+2277
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"2": {
+"shape": [
+1756,
+1139,
+1139
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"3": {
+"shape": [
+878,
+570,
+570
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"4": {
+"shape": [
+439,
+285,
+285
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"5": {
+"shape": [
+220,
+143,
+143
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+}
+},
+"PHerc0500P2/representations/predictions/surfaces/20250820143440-surface-20260413222639-surface-m7-L0-th0.2.zarr/": {
+"zattrs": {
+"multiscales": [
+{
+"axes": [
+{
+"name": "z",
+"type": "space"
+},
+{
+"name": "y",
+"type": "space"
+},
+{
+"name": "x",
+"type": "space"
+}
+],
+"datasets": [
+{
+"coordinateTransformations": [
+{
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"type": "scale"
+}
+],
+"path": "0"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+2.0,
+2.0,
+2.0
+],
+"type": "scale"
+}
+],
+"path": "1"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+4.0,
+4.0,
+4.0
+],
+"type": "scale"
+}
+],
+"path": "2"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+8.0,
+8.0,
+8.0
+],
+"type": "scale"
+}
+],
+"path": "3"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+16.0,
+16.0,
+16.0
+],
+"type": "scale"
+}
+],
+"path": "4"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+32.0,
+32.0,
+32.0
+],
+"type": "scale"
+}
+],
+"path": "5"
+}
+],
+"name": "/",
+"version": "0.4"
+}
+]
+},
+"0": {
+"shape": [
+7057,
+4196,
+4196
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"1": {
+"shape": [
+3529,
+2098,
+2098
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"2": {
+"shape": [
+1765,
+1049,
+1049
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"3": {
+"shape": [
+883,
+525,
+525
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"4": {
+"shape": [
+442,
+263,
+263
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"5": {
+"shape": [
+221,
+132,
+132
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+}
+},
+"PHerc0343/representations/predictions/surfaces/20250521140437-surface-20260413222639-surface-m7-L0-th0.2.zarr/": {
+"zattrs": {
+"multiscales": [
+{
+"axes": [
+{
+"name": "z",
+"type": "space"
+},
+{
+"name": "y",
+"type": "space"
+},
+{
+"name": "x",
+"type": "space"
+}
+],
+"datasets": [
+{
+"coordinateTransformations": [
+{
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"type": "scale"
+}
+],
+"path": "0"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+2.0,
+2.0,
+2.0
+],
+"type": "scale"
+}
+],
+"path": "1"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+4.0,
+4.0,
+4.0
+],
+"type": "scale"
+}
+],
+"path": "2"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+8.0,
+8.0,
+8.0
+],
+"type": "scale"
+}
+],
+"path": "3"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+16.0,
+16.0,
+16.0
+],
+"type": "scale"
+}
+],
+"path": "4"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+32.0,
+32.0,
+32.0
+],
+"type": "scale"
+}
+],
+"path": "5"
+}
+],
+"name": "/",
+"version": "0.4"
+}
+]
+},
+"0": {
+"shape": [
+17998,
+8595,
+8595
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"1": {
+"shape": [
+8999,
+4298,
+4298
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"2": {
+"shape": [
+4500,
+2149,
+2149
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"3": {
+"shape": [
+2250,
+1075,
+1075
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"4": {
+"shape": [
+1125,
+538,
+538
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"5": {
+"shape": [
+563,
+269,
+269
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+}
+},
+"PHercMANBp/representations/predictions/surfaces/20251216152116-surface-20260413222639-surface-m7-L2-th0.2.zarr/": {
+"zattrs": {
+"multiscales": [
+{
+"axes": [
+{
+"name": "z",
+"type": "space"
+},
+{
+"name": "y",
+"type": "space"
+},
+{
+"name": "x",
+"type": "space"
+}
+],
+"datasets": [
+{
+"coordinateTransformations": [
+{
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"type": "scale"
+}
+],
+"path": "0"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+2.0,
+2.0,
+2.0
+],
+"type": "scale"
+}
+],
+"path": "1"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+4.0,
+4.0,
+4.0
+],
+"type": "scale"
+}
+],
+"path": "2"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+8.0,
+8.0,
+8.0
+],
+"type": "scale"
+}
+],
+"path": "3"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+16.0,
+16.0,
+16.0
+],
+"type": "scale"
+}
+],
+"path": "4"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+32.0,
+32.0,
+32.0
+],
+"type": "scale"
+}
+],
+"path": "5"
+}
+],
+"name": "/",
+"version": "0.4"
+}
+]
+},
+"0": {
+"shape": [
+4287,
+3145,
+3145
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"1": {
+"shape": [
+2144,
+1573,
+1573
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"2": {
+"shape": [
+1072,
+787,
+787
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"3": {
+"shape": [
+536,
+394,
+394
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"4": {
+"shape": [
+268,
+197,
+197
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"5": {
+"shape": [
+134,
+99,
+99
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+}
+},
+"PHerc0814/representations/predictions/surfaces/20260309142202-surface-20260413222639-surface-m7-L2-th0.2.zarr/": {
+"zattrs": {
+"multiscales": [
+{
+"axes": [
+{
+"name": "z",
+"type": "space"
+},
+{
+"name": "y",
+"type": "space"
+},
+{
+"name": "x",
+"type": "space"
+}
+],
+"datasets": [
+{
+"coordinateTransformations": [
+{
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"type": "scale"
+}
+],
+"path": "0"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+2.0,
+2.0,
+2.0
+],
+"type": "scale"
+}
+],
+"path": "1"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+4.0,
+4.0,
+4.0
+],
+"type": "scale"
+}
+],
+"path": "2"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+8.0,
+8.0,
+8.0
+],
+"type": "scale"
+}
+],
+"path": "3"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+16.0,
+16.0,
+16.0
+],
+"type": "scale"
+}
+],
+"path": "4"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+32.0,
+32.0,
+32.0
+],
+"type": "scale"
+}
+],
+"path": "5"
+}
+],
+"name": "/",
+"version": "0.4"
+}
+]
+},
+"0": {
+"shape": [
+18642,
+5973,
+5973
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"1": {
+"shape": [
+9321,
+2987,
+2987
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"2": {
+"shape": [
+4661,
+1494,
+1494
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"3": {
+"shape": [
+2331,
+747,
+747
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"4": {
+"shape": [
+1166,
+374,
+374
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"5": {
+"shape": [
+583,
+187,
+187
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+}
+},
+"PHerc0814/representations/predictions/surfaces/20250804134230-surface-20260413222639-surface-m7-L0-th0.2.zarr/": {
+"zattrs": {
+"multiscales": [
+{
+"axes": [
+{
+"name": "z",
+"type": "space"
+},
+{
+"name": "y",
+"type": "space"
+},
+{
+"name": "x",
+"type": "space"
+}
+],
+"datasets": [
+{
+"coordinateTransformations": [
+{
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"type": "scale"
+}
+],
+"path": "0"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+2.0,
+2.0,
+2.0
+],
+"type": "scale"
+}
+],
+"path": "1"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+4.0,
+4.0,
+4.0
+],
+"type": "scale"
+}
+],
+"path": "2"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+8.0,
+8.0,
+8.0
+],
+"type": "scale"
+}
+],
+"path": "3"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+16.0,
+16.0,
+16.0
+],
+"type": "scale"
+}
+],
+"path": "4"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+32.0,
+32.0,
+32.0
+],
+"type": "scale"
+}
+],
+"path": "5"
+}
+],
+"name": "/",
+"version": "0.4"
+}
+]
+},
+"0": {
+"shape": [
+19390,
+5784,
+5784
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"1": {
+"shape": [
+9695,
+2892,
+2892
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"2": {
+"shape": [
+4848,
+1446,
+1446
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"3": {
+"shape": [
+2424,
+723,
+723
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"4": {
+"shape": [
+1212,
+362,
+362
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"5": {
+"shape": [
+606,
+181,
+181
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+}
+},
+"PHerc0826/representations/predictions/surfaces/20250821151701-surface-20260413222639-surface-m7-L0-th0.2.zarr/": {
+"zattrs": {
+"multiscales": [
+{
+"axes": [
+{
+"name": "z",
+"type": "space"
+},
+{
+"name": "y",
+"type": "space"
+},
+{
+"name": "x",
+"type": "space"
+}
+],
+"datasets": [
+{
+"coordinateTransformations": [
+{
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"type": "scale"
+}
+],
+"path": "0"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+2.0,
+2.0,
+2.0
+],
+"type": "scale"
+}
+],
+"path": "1"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+4.0,
+4.0,
+4.0
+],
+"type": "scale"
+}
+],
+"path": "2"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+8.0,
+8.0,
+8.0
+],
+"type": "scale"
+}
+],
+"path": "3"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+16.0,
+16.0,
+16.0
+],
+"type": "scale"
+}
+],
+"path": "4"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+32.0,
+32.0,
+32.0
+],
+"type": "scale"
+}
+],
+"path": "5"
+}
+],
+"name": "/",
+"version": "0.4"
+}
+]
+},
+"0": {
+"shape": [
+16920,
+8169,
+8169
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"1": {
+"shape": [
+8460,
+4085,
+4085
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"2": {
+"shape": [
+4230,
+2043,
+2043
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"3": {
+"shape": [
+2115,
+1022,
+1022
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"4": {
+"shape": [
+1058,
+511,
+511
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"5": {
+"shape": [
+529,
+256,
+256
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+}
+},
+"PHerc0483B/representations/predictions/surfaces/20251124083638-surface-20260413222639-surface-m7-L0-th0.2.zarr/": {
+"zattrs": {
+"multiscales": [
+{
+"axes": [
+{
+"name": "z",
+"type": "space"
+},
+{
+"name": "y",
+"type": "space"
+},
+{
+"name": "x",
+"type": "space"
+}
+],
+"datasets": [
+{
+"coordinateTransformations": [
+{
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"type": "scale"
+}
+],
+"path": "0"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+2.0,
+2.0,
+2.0
+],
+"type": "scale"
+}
+],
+"path": "1"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+4.0,
+4.0,
+4.0
+],
+"type": "scale"
+}
+],
+"path": "2"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+8.0,
+8.0,
+8.0
+],
+"type": "scale"
+}
+],
+"path": "3"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+16.0,
+16.0,
+16.0
+],
+"type": "scale"
+}
+],
+"path": "4"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+32.0,
+32.0,
+32.0
+],
+"type": "scale"
+}
+],
+"path": "5"
+}
+],
+"name": "/",
+"version": "0.4"
+}
+]
+},
+"0": {
+"shape": [
+11880,
+8343,
+8343
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"1": {
+"shape": [
+5940,
+4172,
+4172
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"2": {
+"shape": [
+2970,
+2086,
+2086
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"3": {
+"shape": [
+1485,
+1043,
+1043
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"4": {
+"shape": [
+743,
+522,
+522
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"5": {
+"shape": [
+372,
+261,
+261
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+}
+},
+"PHerc0211/representations/predictions/surfaces/20250821151803-surface-20260413222639-surface-m7-L0-th0.2.zarr/": {
+"zattrs": {
+"multiscales": [
+{
+"axes": [
+{
+"name": "z",
+"type": "space"
+},
+{
+"name": "y",
+"type": "space"
+},
+{
+"name": "x",
+"type": "space"
+}
+],
+"datasets": [
+{
+"coordinateTransformations": [
+{
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"type": "scale"
+}
+],
+"path": "0"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+2.0,
+2.0,
+2.0
+],
+"type": "scale"
+}
+],
+"path": "1"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+4.0,
+4.0,
+4.0
+],
+"type": "scale"
+}
+],
+"path": "2"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+8.0,
+8.0,
+8.0
+],
+"type": "scale"
+}
+],
+"path": "3"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+16.0,
+16.0,
+16.0
+],
+"type": "scale"
+}
+],
+"path": "4"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+32.0,
+32.0,
+32.0
+],
+"type": "scale"
+}
+],
+"path": "5"
+}
+],
+"name": "/",
+"version": "0.4"
+}
+]
+},
+"0": {
+"shape": [
+19416,
+7948,
+7948
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"1": {
+"shape": [
+9708,
+3974,
+3974
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"2": {
+"shape": [
+4854,
+1987,
+1987
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"3": {
+"shape": [
+2427,
+994,
+994
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"4": {
+"shape": [
+1214,
+497,
+497
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"5": {
+"shape": [
+607,
+249,
+249
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+}
+},
+"PHerc0490A/representations/predictions/surfaces/20250521151210-surface-20260413222639-surface-m7-L0-th0.2.zarr/": {
+"zattrs": {
+"multiscales": [
+{
+"axes": [
+{
+"name": "z",
+"type": "space"
+},
+{
+"name": "y",
+"type": "space"
+},
+{
+"name": "x",
+"type": "space"
+}
+],
+"datasets": [
+{
+"coordinateTransformations": [
+{
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"type": "scale"
+}
+],
+"path": "0"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+2.0,
+2.0,
+2.0
+],
+"type": "scale"
+}
+],
+"path": "1"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+4.0,
+4.0,
+4.0
+],
+"type": "scale"
+}
+],
+"path": "2"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+8.0,
+8.0,
+8.0
+],
+"type": "scale"
+}
+],
+"path": "3"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+16.0,
+16.0,
+16.0
+],
+"type": "scale"
+}
+],
+"path": "4"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+32.0,
+32.0,
+32.0
+],
+"type": "scale"
+}
+],
+"path": "5"
+}
+],
+"name": "/",
+"version": "0.4"
+}
+]
+},
+"0": {
+"shape": [
+11698,
+9101,
+9101
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"1": {
+"shape": [
+5849,
+4551,
+4551
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"2": {
+"shape": [
+2925,
+2276,
+2276
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"3": {
+"shape": [
+1463,
+1138,
+1138
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"4": {
+"shape": [
+732,
+569,
+569
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"5": {
+"shape": [
+366,
+285,
+285
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+}
+},
+"PHerc0306B/representations/predictions/surfaces/20250521133212-surface-20260413222639-surface-m7-L0-th0.2.zarr/": {
+"zattrs": {
+"multiscales": [
+{
+"axes": [
+{
+"name": "z",
+"type": "space"
+},
+{
+"name": "y",
+"type": "space"
+},
+{
+"name": "x",
+"type": "space"
+}
+],
+"datasets": [
+{
+"coordinateTransformations": [
+{
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"type": "scale"
+}
+],
+"path": "0"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+2.0,
+2.0,
+2.0
+],
+"type": "scale"
+}
+],
+"path": "1"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+4.0,
+4.0,
+4.0
+],
+"type": "scale"
+}
+],
+"path": "2"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+8.0,
+8.0,
+8.0
+],
+"type": "scale"
+}
+],
+"path": "3"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+16.0,
+16.0,
+16.0
+],
+"type": "scale"
+}
+],
+"path": "4"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+32.0,
+32.0,
+32.0
+],
+"type": "scale"
+}
+],
+"path": "5"
+}
+],
+"name": "/",
+"version": "0.4"
+}
+]
+},
+"0": {
+"shape": [
+15898,
+8849,
+8849
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"1": {
+"shape": [
+7949,
+4425,
+4425
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"2": {
+"shape": [
+3975,
+2213,
+2213
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"3": {
+"shape": [
+1988,
+1107,
+1107
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"4": {
+"shape": [
+994,
+554,
+554
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"5": {
+"shape": [
+497,
+277,
+277
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+}
+},
+"PHerc0813/representations/predictions/surfaces/20250821151723-surface-20260413222639-surface-m7-L0-th0.2.zarr/": {
+"zattrs": {
+"multiscales": [
+{
+"axes": [
+{
+"name": "z",
+"type": "space"
+},
+{
+"name": "y",
+"type": "space"
+},
+{
+"name": "x",
+"type": "space"
+}
+],
+"datasets": [
+{
+"coordinateTransformations": [
+{
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"type": "scale"
+}
+],
+"path": "0"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+2.0,
+2.0,
+2.0
+],
+"type": "scale"
+}
+],
+"path": "1"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+4.0,
+4.0,
+4.0
+],
+"type": "scale"
+}
+],
+"path": "2"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+8.0,
+8.0,
+8.0
+],
+"type": "scale"
+}
+],
+"path": "3"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+16.0,
+16.0,
+16.0
+],
+"type": "scale"
+}
+],
+"path": "4"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+32.0,
+32.0,
+32.0
+],
+"type": "scale"
+}
+],
+"path": "5"
+}
+],
+"name": "/",
+"version": "0.4"
+}
+]
+},
+"0": {
+"shape": [
+16993,
+7947,
+7947
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"1": {
+"shape": [
+8497,
+3974,
+3974
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"2": {
+"shape": [
+4249,
+1987,
+1987
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"3": {
+"shape": [
+2125,
+994,
+994
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"4": {
+"shape": [
+1063,
+497,
+497
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"5": {
+"shape": [
+532,
+249,
+249
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+}
+},
+"PHerc1218/representations/predictions/surfaces/20250521120456-surface-20260413222639-surface-m7-L0-th0.2.zarr/": {
+"zattrs": {
+"multiscales": [
+{
+"axes": [
+{
+"name": "z",
+"type": "space"
+},
+{
+"name": "y",
+"type": "space"
+},
+{
+"name": "x",
+"type": "space"
+}
+],
+"datasets": [
+{
+"coordinateTransformations": [
+{
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"type": "scale"
+}
+],
+"path": "0"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+2.0,
+2.0,
+2.0
+],
+"type": "scale"
+}
+],
+"path": "1"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+4.0,
+4.0,
+4.0
+],
+"type": "scale"
+}
+],
+"path": "2"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+8.0,
+8.0,
+8.0
+],
+"type": "scale"
+}
+],
+"path": "3"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+16.0,
+16.0,
+16.0
+],
+"type": "scale"
+}
+],
+"path": "4"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+32.0,
+32.0,
+32.0
+],
+"type": "scale"
+}
+],
+"path": "5"
+}
+],
+"name": "/",
+"version": "0.4"
+}
+]
+},
+"0": {
+"shape": [
+23247,
+7593,
+7593
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"1": {
+"shape": [
+11624,
+3797,
+3797
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"2": {
+"shape": [
+5812,
+1899,
+1899
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"3": {
+"shape": [
+2906,
+950,
+950
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"4": {
+"shape": [
+1453,
+475,
+475
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"5": {
+"shape": [
+727,
+238,
+238
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+}
+},
+"PHerc0125/representations/predictions/surfaces/20250821151825-surface-20260413222639-surface-m7-L0-th0.2.zarr/": {
+"zattrs": {
+"multiscales": [
+{
+"axes": [
+{
+"name": "z",
+"type": "space"
+},
+{
+"name": "y",
+"type": "space"
+},
+{
+"name": "x",
+"type": "space"
+}
+],
+"datasets": [
+{
+"coordinateTransformations": [
+{
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"type": "scale"
+}
+],
+"path": "0"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+2.0,
+2.0,
+2.0
+],
+"type": "scale"
+}
+],
+"path": "1"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+4.0,
+4.0,
+4.0
+],
+"type": "scale"
+}
+],
+"path": "2"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+8.0,
+8.0,
+8.0
+],
+"type": "scale"
+}
+],
+"path": "3"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+16.0,
+16.0,
+16.0
+],
+"type": "scale"
+}
+],
+"path": "4"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+32.0,
+32.0,
+32.0
+],
+"type": "scale"
+}
+],
+"path": "5"
+}
+],
+"name": "/",
+"version": "0.4"
+}
+]
+},
+"0": {
+"shape": [
+20840,
+8387,
+8387
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"1": {
+"shape": [
+10420,
+4194,
+4194
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"2": {
+"shape": [
+5210,
+2097,
+2097
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"3": {
+"shape": [
+2605,
+1049,
+1049
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"4": {
+"shape": [
+1303,
+525,
+525
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"5": {
+"shape": [
+652,
+263,
+263
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+}
+},
+"PHerc0175B/representations/predictions/surfaces/20250521125822-surface-20260413222639-surface-m7-L0-th0.2.zarr/": {
+"zattrs": {
+"multiscales": [
+{
+"axes": [
+{
+"name": "z",
+"type": "space"
+},
+{
+"name": "y",
+"type": "space"
+},
+{
+"name": "x",
+"type": "space"
+}
+],
+"datasets": [
+{
+"coordinateTransformations": [
+{
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"type": "scale"
+}
+],
+"path": "0"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+2.0,
+2.0,
+2.0
+],
+"type": "scale"
+}
+],
+"path": "1"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+4.0,
+4.0,
+4.0
+],
+"type": "scale"
+}
+],
+"path": "2"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+8.0,
+8.0,
+8.0
+],
+"type": "scale"
+}
+],
+"path": "3"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+16.0,
+16.0,
+16.0
+],
+"type": "scale"
+}
+],
+"path": "4"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+32.0,
+32.0,
+32.0
+],
+"type": "scale"
+}
+],
+"path": "5"
+}
+],
+"name": "/",
+"version": "0.4"
+}
+]
+},
+"0": {
+"shape": [
+15897,
+9613,
+9613
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"1": {
+"shape": [
+7949,
+4807,
+4807
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"2": {
+"shape": [
+3975,
+2404,
+2404
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"3": {
+"shape": [
+1988,
+1202,
+1202
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"4": {
+"shape": [
+994,
+601,
+601
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"5": {
+"shape": [
+497,
+301,
+301
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+}
+},
+"PHercMAN5/representations/predictions/surfaces/20260311104824-surface-20260413222639-surface-m7-L2-th0.2.zarr/": {
+"zattrs": {
+"multiscales": [
+{
+"axes": [
+{
+"name": "z",
+"type": "space"
+},
+{
+"name": "y",
+"type": "space"
+},
+{
+"name": "x",
+"type": "space"
+}
+],
+"datasets": [
+{
+"coordinateTransformations": [
+{
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"type": "scale"
+}
+],
+"path": "0"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+2.0,
+2.0,
+2.0
+],
+"type": "scale"
+}
+],
+"path": "1"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+4.0,
+4.0,
+4.0
+],
+"type": "scale"
+}
+],
+"path": "2"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+8.0,
+8.0,
+8.0
+],
+"type": "scale"
+}
+],
+"path": "3"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+16.0,
+16.0,
+16.0
+],
+"type": "scale"
+}
+],
+"path": "4"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+32.0,
+32.0,
+32.0
+],
+"type": "scale"
+}
+],
+"path": "5"
+}
+],
+"name": "/",
+"version": "0.4"
+}
+]
+},
+"0": {
+"shape": [
+7910,
+4374,
+4374
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"1": {
+"shape": [
+3955,
+2187,
+2187
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"2": {
+"shape": [
+1978,
+1094,
+1094
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"3": {
+"shape": [
+989,
+547,
+547
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"4": {
+"shape": [
+495,
+274,
+274
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"5": {
+"shape": [
+248,
+137,
+137
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+}
+},
+"PHerc0343P/representations/predictions/surfaces/20260304131111-surface-20260413222639-surface-m7-L2-th0.2.zarr/": {
+"zattrs": {
+"multiscales": [
+{
+"axes": [
+{
+"name": "z",
+"type": "space"
+},
+{
+"name": "y",
+"type": "space"
+},
+{
+"name": "x",
+"type": "space"
+}
+],
+"datasets": [
+{
+"coordinateTransformations": [
+{
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"type": "scale"
+}
+],
+"path": "0"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+2.0,
+2.0,
+2.0
+],
+"type": "scale"
+}
+],
+"path": "1"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+4.0,
+4.0,
+4.0
+],
+"type": "scale"
+}
+],
+"path": "2"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+8.0,
+8.0,
+8.0
+],
+"type": "scale"
+}
+],
+"path": "3"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+16.0,
+16.0,
+16.0
+],
+"type": "scale"
+}
+],
+"path": "4"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+32.0,
+32.0,
+32.0
+],
+"type": "scale"
+}
+],
+"path": "5"
+}
+],
+"name": "/",
+"version": "0.4"
+}
+]
+},
+"0": {
+"shape": [
+5179,
+3289,
+3289
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"1": {
+"shape": [
+2590,
+1645,
+1645
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"2": {
+"shape": [
+1295,
+823,
+823
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"3": {
+"shape": [
+648,
+412,
+412
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"4": {
+"shape": [
+324,
+206,
+206
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"5": {
+"shape": [
+162,
+103,
+103
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+}
+},
+"PHerc0846B/representations/predictions/surfaces/20250804142305-surface-20260413222639-surface-m7-L0-th0.2.zarr/": {
+"zattrs": {
+"multiscales": [
+{
+"axes": [
+{
+"name": "z",
+"type": "space"
+},
+{
+"name": "y",
+"type": "space"
+},
+{
+"name": "x",
+"type": "space"
+}
+],
+"datasets": [
+{
+"coordinateTransformations": [
+{
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"type": "scale"
+}
+],
+"path": "0"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+2.0,
+2.0,
+2.0
+],
+"type": "scale"
+}
+],
+"path": "1"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+4.0,
+4.0,
+4.0
+],
+"type": "scale"
+}
+],
+"path": "2"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+8.0,
+8.0,
+8.0
+],
+"type": "scale"
+}
+],
+"path": "3"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+16.0,
+16.0,
+16.0
+],
+"type": "scale"
+}
+],
+"path": "4"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+32.0,
+32.0,
+32.0
+],
+"type": "scale"
+}
+],
+"path": "5"
+}
+],
+"name": "/",
+"version": "0.4"
+}
+]
+},
+"0": {
+"shape": [
+13926,
+7859,
+7859
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"1": {
+"shape": [
+6963,
+3930,
+3930
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"2": {
+"shape": [
+3482,
+1965,
+1965
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"3": {
+"shape": [
+1741,
+983,
+983
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"4": {
+"shape": [
+871,
+492,
+492
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"5": {
+"shape": [
+436,
+246,
+246
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+}
+},
+"PHerc1451/representations/predictions/surfaces/20260319101107-surface-20260413222639-surface-m7-L2-th0.2.zarr/": {
+"zattrs": {
+"multiscales": [
+{
+"axes": [
+{
+"name": "z",
+"type": "space"
+},
+{
+"name": "y",
+"type": "space"
+},
+{
+"name": "x",
+"type": "space"
+}
+],
+"datasets": [
+{
+"coordinateTransformations": [
+{
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"type": "scale"
+}
+],
+"path": "0"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+2.0,
+2.0,
+2.0
+],
+"type": "scale"
+}
+],
+"path": "1"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+4.0,
+4.0,
+4.0
+],
+"type": "scale"
+}
+],
+"path": "2"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+8.0,
+8.0,
+8.0
+],
+"type": "scale"
+}
+],
+"path": "3"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+16.0,
+16.0,
+16.0
+],
+"type": "scale"
+}
+],
+"path": "4"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+32.0,
+32.0,
+32.0
+],
+"type": "scale"
+}
+],
+"path": "5"
+}
+],
+"name": "/",
+"version": "0.4"
+}
+]
+},
+"0": {
+"shape": [
+14986,
+5203,
+5203
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"1": {
+"shape": [
+7493,
+2602,
+2602
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"2": {
+"shape": [
+3747,
+1301,
+1301
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"3": {
+"shape": [
+1874,
+651,
+651
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"4": {
+"shape": [
+937,
+326,
+326
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"5": {
+"shape": [
+469,
+163,
+163
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+}
+},
+"PHerc0358/representations/predictions/surfaces/20250821151737-surface-20260413222639-surface-m7-L0-th0.2.zarr/": {
+"zattrs": {
+"multiscales": [
+{
+"axes": [
+{
+"name": "z",
+"type": "space"
+},
+{
+"name": "y",
+"type": "space"
+},
+{
+"name": "x",
+"type": "space"
+}
+],
+"datasets": [
+{
+"coordinateTransformations": [
+{
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"type": "scale"
+}
+],
+"path": "0"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+2.0,
+2.0,
+2.0
+],
+"type": "scale"
+}
+],
+"path": "1"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+4.0,
+4.0,
+4.0
+],
+"type": "scale"
+}
+],
+"path": "2"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+8.0,
+8.0,
+8.0
+],
+"type": "scale"
+}
+],
+"path": "3"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+16.0,
+16.0,
+16.0
+],
+"type": "scale"
+}
+],
+"path": "4"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+32.0,
+32.0,
+32.0
+],
+"type": "scale"
+}
+],
+"path": "5"
+}
+],
+"name": "/",
+"version": "0.4"
+}
+]
+},
+"0": {
+"shape": [
+14744,
+7783,
+7783
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"1": {
+"shape": [
+7372,
+3892,
+3892
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"2": {
+"shape": [
+3686,
+1946,
+1946
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"3": {
+"shape": [
+1843,
+973,
+973
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"4": {
+"shape": [
+922,
+487,
+487
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"5": {
+"shape": [
+461,
+244,
+244
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+}
+},
+"PHercMANB/representations/predictions/surfaces/20260323091048-surface-20260413222639-surface-m7-L2-th0.2.zarr/": {
+"zattrs": {
+"multiscales": [
+{
+"axes": [
+{
+"name": "z",
+"type": "space"
+},
+{
+"name": "y",
+"type": "space"
+},
+{
+"name": "x",
+"type": "space"
+}
+],
+"datasets": [
+{
+"coordinateTransformations": [
+{
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"type": "scale"
+}
+],
+"path": "0"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+2.0,
+2.0,
+2.0
+],
+"type": "scale"
+}
+],
+"path": "1"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+4.0,
+4.0,
+4.0
+],
+"type": "scale"
+}
+],
+"path": "2"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+8.0,
+8.0,
+8.0
+],
+"type": "scale"
+}
+],
+"path": "3"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+16.0,
+16.0,
+16.0
+],
+"type": "scale"
+}
+],
+"path": "4"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+32.0,
+32.0,
+32.0
+],
+"type": "scale"
+}
+],
+"path": "5"
+}
+],
+"name": "/",
+"version": "0.4"
+}
+]
+},
+"0": {
+"shape": [
+18171,
+6681,
+6681
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"1": {
+"shape": [
+9086,
+3341,
+3341
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"2": {
+"shape": [
+4543,
+1671,
+1671
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"3": {
+"shape": [
+2272,
+836,
+836
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"4": {
+"shape": [
+1136,
+418,
+418
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"5": {
+"shape": [
+568,
+209,
+209
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+}
+},
+"PHerc0841/representations/predictions/surfaces/20260319124803-surface-20260413222639-surface-m7-L2-th0.2.zarr/": {
+"zattrs": {
+"multiscales": [
+{
+"axes": [
+{
+"name": "z",
+"type": "space"
+},
+{
+"name": "y",
+"type": "space"
+},
+{
+"name": "x",
+"type": "space"
+}
+],
+"datasets": [
+{
+"coordinateTransformations": [
+{
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"type": "scale"
+}
+],
+"path": "0"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+2.0,
+2.0,
+2.0
+],
+"type": "scale"
+}
+],
+"path": "1"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+4.0,
+4.0,
+4.0
+],
+"type": "scale"
+}
+],
+"path": "2"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+8.0,
+8.0,
+8.0
+],
+"type": "scale"
+}
+],
+"path": "3"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+16.0,
+16.0,
+16.0
+],
+"type": "scale"
+}
+],
+"path": "4"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+32.0,
+32.0,
+32.0
+],
+"type": "scale"
+}
+],
+"path": "5"
+}
+],
+"name": "/",
+"version": "0.4"
+}
+]
+},
+"0": {
+"shape": [
+3781,
+7618,
+7618
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"1": {
+"shape": [
+1891,
+3809,
+3809
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"2": {
+"shape": [
+946,
+1905,
+1905
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"3": {
+"shape": [
+473,
+953,
+953
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"4": {
+"shape": [
+237,
+477,
+477
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"5": {
+"shape": [
+119,
+239,
+239
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+}
+},
+"PHerc0841/representations/predictions/surfaces/20250821151531-surface-20260413222639-surface-m7-L0-th0.2.zarr/": {
+"zattrs": {
+"multiscales": [
+{
+"axes": [
+{
+"name": "z",
+"type": "space"
+},
+{
+"name": "y",
+"type": "space"
+},
+{
+"name": "x",
+"type": "space"
+}
+],
+"datasets": [
+{
+"coordinateTransformations": [
+{
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"type": "scale"
+}
+],
+"path": "0"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+2.0,
+2.0,
+2.0
+],
+"type": "scale"
+}
+],
+"path": "1"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+4.0,
+4.0,
+4.0
+],
+"type": "scale"
+}
+],
+"path": "2"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+8.0,
+8.0,
+8.0
+],
+"type": "scale"
+}
+],
+"path": "3"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+16.0,
+16.0,
+16.0
+],
+"type": "scale"
+}
+],
+"path": "4"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+32.0,
+32.0,
+32.0
+],
+"type": "scale"
+}
+],
+"path": "5"
+}
+],
+"name": "/",
+"version": "0.4"
+}
+]
+},
+"0": {
+"shape": [
+19400,
+7703,
+7703
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"1": {
+"shape": [
+9700,
+3852,
+3852
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"2": {
+"shape": [
+4850,
+1926,
+1926
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"3": {
+"shape": [
+2425,
+963,
+963
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"4": {
+"shape": [
+1213,
+482,
+482
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"5": {
+"shape": [
+607,
+241,
+241
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+}
+},
+"PHerc0191/representations/predictions/surfaces/20250821151635-surface-20260413222639-surface-m7-L0-th0.2.zarr/": {
+"zattrs": {
+"multiscales": [
+{
+"axes": [
+{
+"name": "z",
+"type": "space"
+},
+{
+"name": "y",
+"type": "space"
+},
+{
+"name": "x",
+"type": "space"
+}
+],
+"datasets": [
+{
+"coordinateTransformations": [
+{
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"type": "scale"
+}
+],
+"path": "0"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+2.0,
+2.0,
+2.0
+],
+"type": "scale"
+}
+],
+"path": "1"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+4.0,
+4.0,
+4.0
+],
+"type": "scale"
+}
+],
+"path": "2"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+8.0,
+8.0,
+8.0
+],
+"type": "scale"
+}
+],
+"path": "3"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+16.0,
+16.0,
+16.0
+],
+"type": "scale"
+}
+],
+"path": "4"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+32.0,
+32.0,
+32.0
+],
+"type": "scale"
+}
+],
+"path": "5"
+}
+],
+"name": "/",
+"version": "0.4"
+}
+]
+},
+"0": {
+"shape": [
+18977,
+8387,
+8387
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"1": {
+"shape": [
+9489,
+4194,
+4194
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"2": {
+"shape": [
+4745,
+2097,
+2097
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"3": {
+"shape": [
+2373,
+1049,
+1049
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"4": {
+"shape": [
+1187,
+525,
+525
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"5": {
+"shape": [
+594,
+263,
+263
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+}
+},
+"PHerc1299/representations/predictions/surfaces/20260309130042-surface-20260413222639-surface-m7-L2-th0.2.zarr/": {
+"zattrs": {
+"multiscales": [
+{
+"axes": [
+{
+"name": "z",
+"type": "space"
+},
+{
+"name": "y",
+"type": "space"
+},
+{
+"name": "x",
+"type": "space"
+}
+],
+"datasets": [
+{
+"coordinateTransformations": [
+{
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"type": "scale"
+}
+],
+"path": "0"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+2.0,
+2.0,
+2.0
+],
+"type": "scale"
+}
+],
+"path": "1"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+4.0,
+4.0,
+4.0
+],
+"type": "scale"
+}
+],
+"path": "2"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+8.0,
+8.0,
+8.0
+],
+"type": "scale"
+}
+],
+"path": "3"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+16.0,
+16.0,
+16.0
+],
+"type": "scale"
+}
+],
+"path": "4"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+32.0,
+32.0,
+32.0
+],
+"type": "scale"
+}
+],
+"path": "5"
+}
+],
+"name": "/",
+"version": "0.4"
+}
+]
+},
+"0": {
+"shape": [
+12309,
+5145,
+5145
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"1": {
+"shape": [
+6155,
+2573,
+2573
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"2": {
+"shape": [
+3078,
+1287,
+1287
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"3": {
+"shape": [
+1539,
+644,
+644
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"4": {
+"shape": [
+770,
+322,
+322
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"5": {
+"shape": [
+385,
+161,
+161
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+}
+},
+"PHerc0800/representations/predictions/surfaces/20250521135224-surface-20260413222639-surface-m7-L0-th0.2.zarr/": {
+"zattrs": {
+"multiscales": [
+{
+"axes": [
+{
+"name": "z",
+"type": "space"
+},
+{
+"name": "y",
+"type": "space"
+},
+{
+"name": "x",
+"type": "space"
+}
+],
+"datasets": [
+{
+"coordinateTransformations": [
+{
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"type": "scale"
+}
+],
+"path": "0"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+2.0,
+2.0,
+2.0
+],
+"type": "scale"
+}
+],
+"path": "1"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+4.0,
+4.0,
+4.0
+],
+"type": "scale"
+}
+],
+"path": "2"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+8.0,
+8.0,
+8.0
+],
+"type": "scale"
+}
+],
+"path": "3"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+16.0,
+16.0,
+16.0
+],
+"type": "scale"
+}
+],
+"path": "4"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+32.0,
+32.0,
+32.0
+],
+"type": "scale"
+}
+],
+"path": "5"
+}
+],
+"name": "/",
+"version": "0.4"
+}
+]
+},
+"0": {
+"shape": [
+24298,
+9867,
+9867
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"1": {
+"shape": [
+12149,
+4934,
+4934
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"2": {
+"shape": [
+6075,
+2467,
+2467
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"3": {
+"shape": [
+3038,
+1234,
+1234
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"4": {
+"shape": [
+1519,
+617,
+617
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"5": {
+"shape": [
+760,
+309,
+309
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+}
+},
+"PHerc0139/representations/predictions/surfaces/20260102150214-surface-20260203205514-surface-recto-2um-ps192-L0-th0.5.zarr/": {
+"zattrs": {
+"multiscales": [
+{
+"axes": [
+{
+"name": "z",
+"type": "space"
+},
+{
+"name": "y",
+"type": "space"
+},
+{
+"name": "x",
+"type": "space"
+}
+],
+"datasets": [
+{
+"coordinateTransformations": [
+{
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"type": "scale"
+}
+],
+"path": "0"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+2.0,
+2.0,
+2.0
+],
+"type": "scale"
+}
+],
+"path": "1"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+4.0,
+4.0,
+4.0
+],
+"type": "scale"
+}
+],
+"path": "2"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+8.0,
+8.0,
+8.0
+],
+"type": "scale"
+}
+],
+"path": "3"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+16.0,
+16.0,
+16.0
+],
+"type": "scale"
+}
+],
+"path": "4"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+32.0,
+32.0,
+32.0
+],
+"type": "scale"
+}
+],
+"path": "5"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+64.0,
+64.0,
+64.0
+],
+"type": "scale"
+}
+],
+"path": "6"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+128.0,
+128.0,
+128.0
+],
+"type": "scale"
+}
+],
+"path": "7"
+}
+],
+"name": "/",
+"version": "0.4"
+}
+]
+},
+"0": {
+"shape": [
+76953,
+26511,
+26511
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"1": {
+"shape": [
+38477,
+13256,
+13256
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"2": {
+"shape": [
+19239,
+6628,
+6628
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"3": {
+"shape": [
+9620,
+3314,
+3314
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"4": {
+"shape": [
+4810,
+1657,
+1657
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"5": {
+"shape": [
+2405,
+829,
+829
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+}
+},
+"PHerc0139/representations/predictions/surfaces/20250728140407-surface-20250701154204-surface-recto-090.zarr/": {
+"zattrs": {
+"multiscales": [
+{
+"axes": [
+{
+"name": "z",
+"type": "space"
+},
+{
+"name": "y",
+"type": "space"
+},
+{
+"name": "x",
+"type": "space"
+}
+],
+"datasets": [
+{
+"coordinateTransformations": [
+{
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"type": "scale"
+}
+],
+"path": "0"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+2.0,
+2.0,
+2.0
+],
+"type": "scale"
+}
+],
+"path": "1"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+4.0,
+4.0,
+4.0
+],
+"type": "scale"
+}
+],
+"path": "2"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+8.0,
+8.0,
+8.0
+],
+"type": "scale"
+}
+],
+"path": "3"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+16.0,
+16.0,
+16.0
+],
+"type": "scale"
+}
+],
+"path": "4"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+32.0,
+32.0,
+32.0
+],
+"type": "scale"
+}
+],
+"path": "5"
+}
+],
+"name": "/",
+"version": "0.4"
+}
+]
+},
+"0": {
+"shape": [
+20974,
+6621,
+6621
+],
+"chunks": [
+128,
+128,
+128
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"1": {
+"shape": [
+10487,
+3311,
+3311
+],
+"chunks": [
+128,
+128,
+128
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"2": {
+"shape": [
+5244,
+1656,
+1656
+],
+"chunks": [
+128,
+128,
+128
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"3": {
+"shape": [
+2622,
+828,
+828
+],
+"chunks": [
+128,
+128,
+128
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"4": {
+"shape": [
+1311,
+414,
+414
+],
+"chunks": [
+128,
+128,
+128
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"5": {
+"shape": [
+656,
+207,
+207
+],
+"chunks": [
+128,
+128,
+128
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+}
+},
+"PHerc0139/representations/predictions/surfaces/20250728140407-surface-20260413222639-surface-m7-L0-th0.2.zarr/": {
+"zattrs": {
+"multiscales": [
+{
+"axes": [
+{
+"name": "z",
+"type": "space"
+},
+{
+"name": "y",
+"type": "space"
+},
+{
+"name": "x",
+"type": "space"
+}
+],
+"datasets": [
+{
+"coordinateTransformations": [
+{
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"type": "scale"
+}
+],
+"path": "0"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+2.0,
+2.0,
+2.0
+],
+"type": "scale"
+}
+],
+"path": "1"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+4.0,
+4.0,
+4.0
+],
+"type": "scale"
+}
+],
+"path": "2"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+8.0,
+8.0,
+8.0
+],
+"type": "scale"
+}
+],
+"path": "3"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+16.0,
+16.0,
+16.0
+],
+"type": "scale"
+}
+],
+"path": "4"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+32.0,
+32.0,
+32.0
+],
+"type": "scale"
+}
+],
+"path": "5"
+}
+],
+"name": "/",
+"version": "0.4"
+}
+]
+},
+"0": {
+"shape": [
+20974,
+6621,
+6621
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"1": {
+"shape": [
+10487,
+3311,
+3311
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"2": {
+"shape": [
+5244,
+1656,
+1656
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"3": {
+"shape": [
+2622,
+828,
+828
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"4": {
+"shape": [
+1311,
+414,
+414
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"5": {
+"shape": [
+656,
+207,
+207
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+}
+},
+"PHerc0490B/representations/predictions/surfaces/20250521151215-surface-20260413222639-surface-m7-L0-th0.2.zarr/": {
+"zattrs": {
+"multiscales": [
+{
+"axes": [
+{
+"name": "z",
+"type": "space"
+},
+{
+"name": "y",
+"type": "space"
+},
+{
+"name": "x",
+"type": "space"
+}
+],
+"datasets": [
+{
+"coordinateTransformations": [
+{
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"type": "scale"
+}
+],
+"path": "0"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+2.0,
+2.0,
+2.0
+],
+"type": "scale"
+}
+],
+"path": "1"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+4.0,
+4.0,
+4.0
+],
+"type": "scale"
+}
+],
+"path": "2"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+8.0,
+8.0,
+8.0
+],
+"type": "scale"
+}
+],
+"path": "3"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+16.0,
+16.0,
+16.0
+],
+"type": "scale"
+}
+],
+"path": "4"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+32.0,
+32.0,
+32.0
+],
+"type": "scale"
+}
+],
+"path": "5"
+}
+],
+"name": "/",
+"version": "0.4"
+}
+]
+},
+"0": {
+"shape": [
+10648,
+8343,
+8343
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"1": {
+"shape": [
+5324,
+4172,
+4172
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"2": {
+"shape": [
+2662,
+2086,
+2086
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"3": {
+"shape": [
+1331,
+1043,
+1043
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"4": {
+"shape": [
+666,
+522,
+522
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"5": {
+"shape": [
+333,
+261,
+261
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+}
+},
+"PHerc0483A/representations/predictions/surfaces/20250521140913-surface-20260413222639-surface-m7-L0-th0.2.zarr/": {
+"zattrs": {
+"multiscales": [
+{
+"axes": [
+{
+"name": "z",
+"type": "space"
+},
+{
+"name": "y",
+"type": "space"
+},
+{
+"name": "x",
+"type": "space"
+}
+],
+"datasets": [
+{
+"coordinateTransformations": [
+{
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"type": "scale"
+}
+],
+"path": "0"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+2.0,
+2.0,
+2.0
+],
+"type": "scale"
+}
+],
+"path": "1"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+4.0,
+4.0,
+4.0
+],
+"type": "scale"
+}
+],
+"path": "2"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+8.0,
+8.0,
+8.0
+],
+"type": "scale"
+}
+],
+"path": "3"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+16.0,
+16.0,
+16.0
+],
+"type": "scale"
+}
+],
+"path": "4"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+32.0,
+32.0,
+32.0
+],
+"type": "scale"
+}
+],
+"path": "5"
+}
+],
+"name": "/",
+"version": "0.4"
+}
+]
+},
+"0": {
+"shape": [
+15898,
+8849,
+8849
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"1": {
+"shape": [
+7949,
+4425,
+4425
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"2": {
+"shape": [
+3975,
+2213,
+2213
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"3": {
+"shape": [
+1988,
+1107,
+1107
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"4": {
+"shape": [
+994,
+554,
+554
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"5": {
+"shape": [
+497,
+277,
+277
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+}
+},
+"PHerc0257/representations/predictions/surfaces/20250821151750-surface-20260413222639-surface-m7-L0-th0.2.zarr/": {
+"zattrs": {
+"multiscales": [
+{
+"axes": [
+{
+"name": "z",
+"type": "space"
+},
+{
+"name": "y",
+"type": "space"
+},
+{
+"name": "x",
+"type": "space"
+}
+],
+"datasets": [
+{
+"coordinateTransformations": [
+{
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"type": "scale"
+}
+],
+"path": "0"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+2.0,
+2.0,
+2.0
+],
+"type": "scale"
+}
+],
+"path": "1"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+4.0,
+4.0,
+4.0
+],
+"type": "scale"
+}
+],
+"path": "2"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+8.0,
+8.0,
+8.0
+],
+"type": "scale"
+}
+],
+"path": "3"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+16.0,
+16.0,
+16.0
+],
+"type": "scale"
+}
+],
+"path": "4"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+32.0,
+32.0,
+32.0
+],
+"type": "scale"
+}
+],
+"path": "5"
+}
+],
+"name": "/",
+"version": "0.4"
+}
+]
+},
+"0": {
+"shape": [
+18872,
+8388,
+8388
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"1": {
+"shape": [
+9436,
+4194,
+4194
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"2": {
+"shape": [
+4718,
+2097,
+2097
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"3": {
+"shape": [
+2359,
+1049,
+1049
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"4": {
+"shape": [
+1180,
+525,
+525
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"5": {
+"shape": [
+590,
+263,
+263
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+}
+},
+"PHercParis4/representations/predictions/surfaces/20260411134726-surface-20260413222639-surface-m7-L2-th0.2.zarr/": {
+"zattrs": {
+"multiscales": [
+{
+"axes": [
+{
+"name": "z",
+"type": "space"
+},
+{
+"name": "y",
+"type": "space"
+},
+{
+"name": "x",
+"type": "space"
+}
+],
+"datasets": [
+{
+"coordinateTransformations": [
+{
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"type": "scale"
+}
+],
+"path": "0"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+2.0,
+2.0,
+2.0
+],
+"type": "scale"
+}
+],
+"path": "1"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+4.0,
+4.0,
+4.0
+],
+"type": "scale"
+}
+],
+"path": "2"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+8.0,
+8.0,
+8.0
+],
+"type": "scale"
+}
+],
+"path": "3"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+16.0,
+16.0,
+16.0
+],
+"type": "scale"
+}
+],
+"path": "4"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+32.0,
+32.0,
+32.0
+],
+"type": "scale"
+}
+],
+"path": "5"
+}
+],
+"name": "/",
+"version": "0.4"
+}
+]
+},
+"0": {
+"shape": [
+18946,
+8174,
+8174
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"1": {
+"shape": [
+9473,
+4087,
+4087
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"2": {
+"shape": [
+4737,
+2044,
+2044
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"3": {
+"shape": [
+2369,
+1022,
+1022
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"4": {
+"shape": [
+1185,
+511,
+511
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"5": {
+"shape": [
+593,
+256,
+256
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+}
+},
+"PHercParis4/representations/predictions/surfaces/20260411134726-surface-20260413141734-surface-recto-2um-ps256-L0-th0.45.zarr/": {
+"zattrs": {
+"multiscales": [
+{
+"axes": [
+{
+"name": "z",
+"type": "space"
+},
+{
+"name": "y",
+"type": "space"
+},
+{
+"name": "x",
+"type": "space"
+}
+],
+"datasets": [
+{
+"coordinateTransformations": [
+{
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"type": "scale"
+}
+],
+"path": "0"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+2.0,
+2.0,
+2.0
+],
+"type": "scale"
+}
+],
+"path": "1"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+4.0,
+4.0,
+4.0
+],
+"type": "scale"
+}
+],
+"path": "2"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+8.0,
+8.0,
+8.0
+],
+"type": "scale"
+}
+],
+"path": "3"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+16.0,
+16.0,
+16.0
+],
+"type": "scale"
+}
+],
+"path": "4"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+32.0,
+32.0,
+32.0
+],
+"type": "scale"
+}
+],
+"path": "5"
+}
+],
+"name": "/",
+"version": "0.4"
+}
+]
+},
+"0": {
+"shape": [
+75784,
+32693,
+32693
+],
+"chunks": [
+256,
+256,
+256
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"1": {
+"shape": [
+37892,
+16347,
+16347
+],
+"chunks": [
+256,
+256,
+256
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"2": {
+"shape": [
+18946,
+8174,
+8174
+],
+"chunks": [
+256,
+256,
+256
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"3": {
+"shape": [
+9473,
+4087,
+4087
+],
+"chunks": [
+256,
+256,
+256
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"4": {
+"shape": [
+4737,
+2044,
+2044
+],
+"chunks": [
+256,
+256,
+256
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"5": {
+"shape": [
+2369,
+1022,
+1022
+],
+"chunks": [
+256,
+256,
+256
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+}
+},
+"PHerc0268/representations/predictions/surfaces/20251110183117-surface-20260413222639-surface-m7-L0-th0.2.zarr/": {
+"zattrs": {
+"multiscales": [
+{
+"axes": [
+{
+"name": "z",
+"type": "space"
+},
+{
+"name": "y",
+"type": "space"
+},
+{
+"name": "x",
+"type": "space"
+}
+],
+"datasets": [
+{
+"coordinateTransformations": [
+{
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"type": "scale"
+}
+],
+"path": "0"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+2.0,
+2.0,
+2.0
+],
+"type": "scale"
+}
+],
+"path": "1"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+4.0,
+4.0,
+4.0
+],
+"type": "scale"
+}
+],
+"path": "2"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+8.0,
+8.0,
+8.0
+],
+"type": "scale"
+}
+],
+"path": "3"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+16.0,
+16.0,
+16.0
+],
+"type": "scale"
+}
+],
+"path": "4"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+32.0,
+32.0,
+32.0
+],
+"type": "scale"
+}
+],
+"path": "5"
+}
+],
+"name": "/",
+"version": "0.4"
+}
+]
+},
+"0": {
+"shape": [
+14833,
+12145,
+12145
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"1": {
+"shape": [
+7417,
+6073,
+6073
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"2": {
+"shape": [
+3709,
+3037,
+3037
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"3": {
+"shape": [
+1855,
+1519,
+1519
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"4": {
+"shape": [
+928,
+760,
+760
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"5": {
+"shape": [
+464,
+380,
+380
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+}
+},
+"PHerc1545/representations/predictions/surfaces/20250821151648-surface-20260413222639-surface-m7-L0-th0.2.zarr/": {
+"zattrs": {
+"multiscales": [
+{
+"axes": [
+{
+"name": "z",
+"type": "space"
+},
+{
+"name": "y",
+"type": "space"
+},
+{
+"name": "x",
+"type": "space"
+}
+],
+"datasets": [
+{
+"coordinateTransformations": [
+{
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"type": "scale"
+}
+],
+"path": "0"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+2.0,
+2.0,
+2.0
+],
+"type": "scale"
+}
+],
+"path": "1"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+4.0,
+4.0,
+4.0
+],
+"type": "scale"
+}
+],
+"path": "2"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+8.0,
+8.0,
+8.0
+],
+"type": "scale"
+}
+],
+"path": "3"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+16.0,
+16.0,
+16.0
+],
+"type": "scale"
+}
+],
+"path": "4"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+32.0,
+32.0,
+32.0
+],
+"type": "scale"
+}
+],
+"path": "5"
+}
+],
+"name": "/",
+"version": "0.4"
+}
+]
+},
+"0": {
+"shape": [
+20961,
+7506,
+7506
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"1": {
+"shape": [
+10481,
+3753,
+3753
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"2": {
+"shape": [
+5241,
+1877,
+1877
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"3": {
+"shape": [
+2621,
+939,
+939
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"4": {
+"shape": [
+1311,
+470,
+470
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"5": {
+"shape": [
+656,
+235,
+235
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+}
+},
+"PHerc1447/representations/predictions/surfaces/20250521151220-surface-20260413222639-surface-m7-L0-th0.2.zarr/": {
+"zattrs": {
+"multiscales": [
+{
+"axes": [
+{
+"name": "z",
+"type": "space"
+},
+{
+"name": "y",
+"type": "space"
+},
+{
+"name": "x",
+"type": "space"
+}
+],
+"datasets": [
+{
+"coordinateTransformations": [
+{
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"type": "scale"
+}
+],
+"path": "0"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+2.0,
+2.0,
+2.0
+],
+"type": "scale"
+}
+],
+"path": "1"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+4.0,
+4.0,
+4.0
+],
+"type": "scale"
+}
+],
+"path": "2"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+8.0,
+8.0,
+8.0
+],
+"type": "scale"
+}
+],
+"path": "3"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+16.0,
+16.0,
+16.0
+],
+"type": "scale"
+}
+],
+"path": "4"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+32.0,
+32.0,
+32.0
+],
+"type": "scale"
+}
+],
+"path": "5"
+}
+],
+"name": "/",
+"version": "0.4"
+}
+]
+},
+"0": {
+"shape": [
+24297,
+8343,
+8343
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"1": {
+"shape": [
+12149,
+4172,
+4172
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"2": {
+"shape": [
+6075,
+2086,
+2086
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"3": {
+"shape": [
+3038,
+1043,
+1043
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"4": {
+"shape": [
+1519,
+522,
+522
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"5": {
+"shape": [
+760,
+261,
+261
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+}
+},
+"PHerc1203/representations/predictions/surfaces/20260319130212-surface-20260413222639-surface-m7-L2-th0.2.zarr/": {
+"zattrs": {
+"multiscales": [
+{
+"axes": [
+{
+"name": "z",
+"type": "space"
+},
+{
+"name": "y",
+"type": "space"
+},
+{
+"name": "x",
+"type": "space"
+}
+],
+"datasets": [
+{
+"coordinateTransformations": [
+{
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"type": "scale"
+}
+],
+"path": "0"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+2.0,
+2.0,
+2.0
+],
+"type": "scale"
+}
+],
+"path": "1"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+4.0,
+4.0,
+4.0
+],
+"type": "scale"
+}
+],
+"path": "2"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+8.0,
+8.0,
+8.0
+],
+"type": "scale"
+}
+],
+"path": "3"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+16.0,
+16.0,
+16.0
+],
+"type": "scale"
+}
+],
+"path": "4"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+32.0,
+32.0,
+32.0
+],
+"type": "scale"
+}
+],
+"path": "5"
+}
+],
+"name": "/",
+"version": "0.4"
+}
+]
+},
+"0": {
+"shape": [
+3785,
+6624,
+6624
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"1": {
+"shape": [
+1893,
+3312,
+3312
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"2": {
+"shape": [
+947,
+1656,
+1656
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"3": {
+"shape": [
+474,
+828,
+828
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"4": {
+"shape": [
+237,
+414,
+414
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"5": {
+"shape": [
+119,
+207,
+207
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+}
+},
+"PHerc1203/representations/predictions/surfaces/20250820131727-surface-20260413222639-surface-m7-L0-th0.2.zarr/": {
+"zattrs": {
+"multiscales": [
+{
+"axes": [
+{
+"name": "z",
+"type": "space"
+},
+{
+"name": "y",
+"type": "space"
+},
+{
+"name": "x",
+"type": "space"
+}
+],
+"datasets": [
+{
+"coordinateTransformations": [
+{
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"type": "scale"
+}
+],
+"path": "0"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+2.0,
+2.0,
+2.0
+],
+"type": "scale"
+}
+],
+"path": "1"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+4.0,
+4.0,
+4.0
+],
+"type": "scale"
+}
+],
+"path": "2"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+8.0,
+8.0,
+8.0
+],
+"type": "scale"
+}
+],
+"path": "3"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+16.0,
+16.0,
+16.0
+],
+"type": "scale"
+}
+],
+"path": "4"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+32.0,
+32.0,
+32.0
+],
+"type": "scale"
+}
+],
+"path": "5"
+}
+],
+"name": "/",
+"version": "0.4"
+}
+]
+},
+"0": {
+"shape": [
+18977,
+6844,
+6844
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"1": {
+"shape": [
+9489,
+3422,
+3422
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"2": {
+"shape": [
+4745,
+1711,
+1711
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"3": {
+"shape": [
+2373,
+856,
+856
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"4": {
+"shape": [
+1187,
+428,
+428
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"5": {
+"shape": [
+594,
+214,
+214
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+}
+},
+"PHerc0009B/representations/predictions/surfaces/20260319104112-surface-20260413222639-surface-m7-L2-th0.2.zarr/": {
+"zattrs": {
+"multiscales": [
+{
+"axes": [
+{
+"name": "z",
+"type": "space"
+},
+{
+"name": "y",
+"type": "space"
+},
+{
+"name": "x",
+"type": "space"
+}
+],
+"datasets": [
+{
+"coordinateTransformations": [
+{
+"scale": [
+1.0,
+1.0,
+1.0
+],
+"type": "scale"
+}
+],
+"path": "0"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+2.0,
+2.0,
+2.0
+],
+"type": "scale"
+}
+],
+"path": "1"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+4.0,
+4.0,
+4.0
+],
+"type": "scale"
+}
+],
+"path": "2"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+8.0,
+8.0,
+8.0
+],
+"type": "scale"
+}
+],
+"path": "3"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+16.0,
+16.0,
+16.0
+],
+"type": "scale"
+}
+],
+"path": "4"
+},
+{
+"coordinateTransformations": [
+{
+"scale": [
+32.0,
+32.0,
+32.0
+],
+"type": "scale"
+}
+],
+"path": "5"
+}
+],
+"name": "/",
+"version": "0.4"
+}
+]
+},
+"0": {
+"shape": [
+7278,
+7065,
+7065
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"1": {
+"shape": [
+3639,
+3533,
+3533
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"2": {
+"shape": [
+1820,
+1767,
+1767
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"3": {
+"shape": [
+910,
+884,
+884
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"4": {
+"shape": [
+455,
+442,
+442
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+},
+"5": {
+"shape": [
+228,
+221,
+221
+],
+"chunks": [
+192,
+192,
+192
+],
+"dtype": "|u1",
+"compressor": {
+"blocksize": 0,
+"clevel": 1,
+"cname": "zstd",
+"id": "blosc",
+"shuffle": 1
+},
+"dimension_separator": "/"
+}
+}
+}

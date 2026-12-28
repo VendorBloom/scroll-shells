@@ -1,0 +1,8 @@
+Scroll(name='PHercParis4', volume='20260411134726', level=2, um=9.6, shape=(18946, 8174, 8174), prediction='PHercParis4/representations/predictions/surfaces/20260411134726-surface-20260413222639-surface-m7-L2-th0.2.zarr/', lasagna='PHercParis4/representations/predictions/lasagna/20260411134726-lasagna-20260419180421-L2/', ct='PHercParis4/volumes/20260411134726-2.400um-0.2m-78keV-masked.zarr/', axis_from='the project, 20260411134726-umbilicus-20260524235033.json')
+sheet (18946, 8174, 8174) (192, 192, 192), density (4737, 2044, 2044) (64, 64, 64) unit 0.001, ct (4737, 2044, 2044) (128, 128, 128) uint8, centre line z 563 to 18240, 146 points
+  1 of 94 layers, 10 s
+  21 of 94 layers, 93 s
+  41 of 94 layers, 180 s
+  61 of 94 layers, 267 s
+  81 of 94 layers, 398 s
+556 slices, reach 6128, scroll out to 3584, 822 MB, 399 s

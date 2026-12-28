@@ -1,0 +1,9 @@
+PHerc1447 0 places with a number set by hand, none
+PHerc1447: brightness 93, body found on 96.7% of the rays, mask edge beyond it by 52 voxels (median)
+  brightness of air outside 52, commonest dark value inside 54
+  heart of the scroll beside the centre line by 51 voxels (median), 125 (90 %)
+  air 52, sense -1: 50% of 44 slices, -0.6 sheets a slice, 1.3 deviations
+/home/runner/work/scroll-shells/scroll-shells/scrollshells/report.py:82: RuntimeWarning: All-NaN slice encountered
+  "by_height": [[int(p.z[rows[k]])] + [round(float(np.nanmedian(got[w][k:k + 24])), 1) for w in ("number", "weighed", "density", "weight", "shell")]
+  mass of one winding, inner middle outer third: [640. 594. 610.], disagreement per sheet 0.0145
+{"scroll": "PHerc1447", "volume": "20250521151220", "sense": -1, "sense_votes": 0.5, "slices": 673, "shell_filled": 0.45, "sense_deviations": 1.3, "number": {"count": 139875, "p10": 83.12, "median": 101.36, "p90": 143.62}, "weighed": {"count": 139875, "p10": 86.78, "median": 106.69, "p90": 146.47}, "density": {"count": 139875, "p10": 88.03, "median": 111.11, "p90": 156.31}, "weight": {"count": 139875, "p10": 84.96, "median": 108.07, "p90": 150.96}, "count_number": [98.75, 0.32], "count_weighed": [102.0, 0.35], "count_density": [102.0, 0.26]}

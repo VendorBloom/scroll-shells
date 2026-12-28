@@ -1,0 +1,7 @@
+Scroll(name='PHerc0826', volume='20250821151701', level=0, um=9.362, shape=(16920, 8169, 8169), prediction='PHerc0826/representations/predictions/surfaces/20250821151701-surface-20260413222639-surface-m7-L0-th0.2.zarr/', lasagna='PHerc0826/representations/predictions/lasagna/20250821151701-lasagna-20260419180421/', ct='PHerc0826/volumes/20250821151701-9.362um-1.2m-113keV-masked.zarr/', axis_from='the project, 20250821151701-umbilicus-20260808113303.json')
+sheet (16920, 8169, 8169) (192, 192, 192), density (4230, 2043, 2043) (32, 32, 32) unit 0.001, ct (4230, 2043, 2043) (128, 128, 128) uint8, centre line z 1941 to 16262, 49 points
+  1 of 76 layers, 77 s
+  21 of 76 layers, 211 s
+  41 of 76 layers, 282 s
+  61 of 76 layers, 385 s
+451 slices, reach 6120, scroll out to 5124, 515 MB, 455 s

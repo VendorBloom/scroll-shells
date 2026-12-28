@@ -1,0 +1,298 @@
+{
+"": [
+"PHerc0009B/",
+"PHerc0125/",
+"PHerc0139/",
+"PHerc0175A/",
+"PHerc0175B/",
+"PHerc0191/",
+"PHerc0211/",
+"PHerc0257/",
+"PHerc0268/",
+"PHerc0306B/",
+"PHerc0332/",
+"PHerc0343/",
+"PHerc0343P/",
+"PHerc0358/",
+"PHerc0483A/",
+"PHerc0483B/",
+"PHerc0490A/",
+"PHerc0490B/",
+"PHerc0500P2/",
+"PHerc0800/",
+"PHerc0813/",
+"PHerc0814/",
+"PHerc0826/",
+"PHerc0841/",
+"PHerc0846A/",
+"PHercParis4/"
+],
+"PHerc0009B/": [
+"20260319104112/"
+],
+"PHerc0009B/20260319104112/": [
+"tracks/"
+],
+"PHerc0009B/20260319104112/tracks/": [
+"PHerc0009B_20260319104112_surface_m7_L2_th0.2.dbm.vctracks/",
+"PHerc0009B_20260319104112_surface_m7_L2_th0.2.dbm",
+"PHerc0009B_20260319104112_surface_m7_L2_th0.2.dbm-shm",
+"PHerc0009B_20260319104112_surface_m7_L2_th0.2.dbm-wal",
+"PHerc0009B_20260319104112_surface_m7_L2_th0.2.dbm.crossings.npz",
+"PHerc0009B_20260319104112_surface_m7_L2_th0.2.extract.json"
+],
+"PHerc0125/": [
+"20250821151825/"
+],
+"PHerc0125/20250821151825/": [
+"tracks/"
+],
+"PHerc0125/20250821151825/tracks/": [
+"PHerc0125_20250821151825_surface_m7_L0_th0.2.dbm.vctracks/",
+"PHerc0125_20250821151825_surface_m7_L0_th0.2.dbm",
+"PHerc0125_20250821151825_surface_m7_L0_th0.2.dbm.crossings.npz",
+"PHerc0125_20250821151825_surface_m7_L0_th0.2.extract.json"
+],
+"PHerc0139/": [
+"20250728140407/"
+],
+"PHerc0139/20250728140407/": [
+"tracks/"
+],
+"PHerc0139/20250728140407/tracks/": [
+"PHerc0139_20250728140407_surface_m7_L0_th0.2.dbm.vctracks/",
+"PHerc0139_20250728140407_surface_m7_L0_th0.2.dbm",
+"PHerc0139_20250728140407_surface_m7_L0_th0.2.dbm.crossings.npz",
+"PHerc0139_20250728140407_surface_m7_L0_th0.2.extract.json"
+],
+"PHerc0175A/": [
+"20250521115057/"
+],
+"PHerc0175A/20250521115057/": [
+"tracks/"
+],
+"PHerc0175A/20250521115057/tracks/": [
+"PHerc0175A_20250521115057_surface_m7_L0_th0.2.dbm.vctracks/",
+"PHerc0175A_20250521115057_surface_m7_L0_th0.2.dbm",
+"PHerc0175A_20250521115057_surface_m7_L0_th0.2.dbm.crossings.npz",
+"PHerc0175A_20250521115057_surface_m7_L0_th0.2.extract.json"
+],
+"PHerc0175B/": [
+"20250521125822/"
+],
+"PHerc0175B/20250521125822/": [
+"tracks/"
+],
+"PHerc0175B/20250521125822/tracks/": [
+"PHerc0175B_20250521125822_surface_m7_L0_th0.2.dbm.vctracks/",
+"PHerc0175B_20250521125822_surface_m7_L0_th0.2.dbm",
+"PHerc0175B_20250521125822_surface_m7_L0_th0.2.dbm.crossings.npz",
+"PHerc0175B_20250521125822_surface_m7_L0_th0.2.extract.json"
+],
+"PHerc0191/": [
+"20250821151635/"
+],
+"PHerc0191/20250821151635/": [
+"tracks/"
+],
+"PHerc0191/20250821151635/tracks/": [
+"PHerc0191_20250821151635_surface_m7_L0_th0.2.dbm.vctracks/",
+"PHerc0191_20250821151635_surface_m7_L0_th0.2.dbm",
+"PHerc0191_20250821151635_surface_m7_L0_th0.2.dbm.crossings.npz",
+"PHerc0191_20250821151635_surface_m7_L0_th0.2.extract.json"
+],
+"PHerc0211/": [
+"20250821151803/"
+],
+"PHerc0211/20250821151803/": [
+"tracks/"
+],
+"PHerc0211/20250821151803/tracks/": [
+"PHerc0211_20250821151803_surface_m7_L0_th0.2.dbm.vctracks/",
+"PHerc0211_20250821151803_surface_m7_L0_th0.2.dbm",
+"PHerc0211_20250821151803_surface_m7_L0_th0.2.dbm.crossings.npz",
+"PHerc0211_20250821151803_surface_m7_L0_th0.2.extract.json"
+],
+"PHerc0257/": [
+"20250821151750/"
+],
+"PHerc0257/20250821151750/": [
+"tracks/"
+],
+"PHerc0257/20250821151750/tracks/": [
+"PHerc0257_20250821151750_surface_m7_L0_th0.2.dbm.vctracks/",
+"PHerc0257_20250821151750_surface_m7_L0_th0.2.dbm",
+"PHerc0257_20250821151750_surface_m7_L0_th0.2.dbm.crossings.npz",
+"PHerc0257_20250821151750_surface_m7_L0_th0.2.extract.json"
+],
+"PHerc0268/": [
+"20251110183117/"
+],
+"PHerc0268/20251110183117/": [
+"tracks/"
+],
+"PHerc0268/20251110183117/tracks/": [
+"PHerc0268_20251110183117_surface_m7_L0_th0.2.dbm.vctracks/",
+"PHerc0268_20251110183117_surface_m7_L0_th0.2.dbm",
+"PHerc0268_20251110183117_surface_m7_L0_th0.2.dbm.crossings.npz",
+"PHerc0268_20251110183117_surface_m7_L0_th0.2.extract.json"
+],
+"PHerc0306B/": [
+"20250521133212/"
+],
+"PHerc0306B/20250521133212/": [
+"tracks/"
+],
+"PHerc0306B/20250521133212/tracks/": [
+"PHerc0306B_20250521133212_surface_m7_L0_th0.2.dbm.vctracks/",
+"PHerc0306B_20250521133212_surface_m7_L0_th0.2.dbm",
+"PHerc0306B_20250521133212_surface_m7_L0_th0.2.dbm.crossings.npz",
+"PHerc0306B_20250521133212_surface_m7_L0_th0.2.extract.json"
+],
+"PHerc0332/": [
+"20251211183505/"
+],
+"PHerc0332/20251211183505/": [
+"anchors/",
+"eval/",
+"fibers/",
+"fr20/",
+"graph_patches/",
+"labels/",
+"lasagna_sidecars/",
+"main/",
+"outer_shell/",
+"predictions/",
+"repro/",
+"slice_lines/",
+"strips/",
+"tracks/",
+"umbilicus/",
+"wc21/",
+"INVENTORY.json",
+"README.md",
+"UPLOAD_COMPLETE",
+"spiral-scroll.json"
+],
+"PHerc0332/20251211183505/anchors/": [
+"variants/",
+"abs_winding_train_sheet.json",
+"anchors_held_records.json",
+"anchors_train_records.json",
+"holdout.json"
+],
+"PHerc0332/20251211183505/eval/": [
+"audits/",
+"frozen_s1_scorer/",
+"DEPENDENCIES.md",
+"frozen_source_bundle.sha256",
+"frozen_source_drift.txt",
+"frozen_source_s1_f327248db2c1f694.tar.zst",
+"holdout.json",
+"inputs.sha256",
+"promote.py",
+"slice_eval.py",
+"source.sha256",
+"venv.json",
+"window_eval_set.json"
+],
+"PHerc0332/20251211183505/fr20/": [
+"inputs/",
+"results/",
+"scripts/",
+"README.md",
+"SHA256SUMS"
+],
+"PHerc0332/20251211183505/labels/": [
+"spots/"
+],
+"PHerc0332/20251211183505/lasagna_sidecars/": [
+"las_008_grad_mag.ome.zarr.respool_g4/",
+"las_008_nx.ome.zarr.respool_g4_pair/"
+],
+"PHerc0332/20251211183505/main/": [
+"inputs/",
+"results/",
+"scripts/",
+"README.md",
+"SHA256SUMS",
+"m6seam22.vcobj"
+],
+"PHerc0332/20251211183505/outer_shell/": [
+"meta.json",
+"x.tif",
+"y.tif",
+"z.tif"
+],
+"PHerc0332/20251211183505/predictions/": [
+"m7_tta_prob_u8/",
+"m7_tta_th0.3/",
+"qualzz_v2/"
+],
+"PHerc0332/20251211183505/repro/": [
+"arms/",
+"delta/",
+"env/",
+"launch/",
+"recipes/",
+"runs/",
+"INVENTORY.json",
+"README.md",
+"UPLOAD_COMPLETE",
+"assemble_arm.py",
+"check_track_caches.py",
+"compare_scores.py",
+"dataset_manifest.py",
+"members.sha256",
+"run_reference.sh"
+],
+"PHerc0332/20251211183505/slice_lines/": [
+"PHerc0332_vcslices.volpkg.json/"
+],
+"PHerc0332/20251211183505/strips/": [
+"fibre_width_experimental_20261128/",
+"unused/",
+"strip-auto.list",
+"strip-auto.tar.zst",
+"strip-net.list",
+"strip-net.tar.zst",
+"strip-v2b.list",
+"strip-v2b.tar.zst",
+"strip-v2f.list",
+"strip-v2f.tar.zst",
+"strip-v2s.list",
+"strip-v2s.tar.zst"
+],
+"PHerc0332/20251211183505/tracks/": [
+"PHerc0332_20251211183505_surface_m7_L2_th0.2.dbm.vctracks/",
+"PHerc0332_20251211183505_surface_m7_tta_L2_th0.3.dbm.vctracks/",
+"PHerc0332_20251211183505_surface_m7_L2_th0.2.dbm",
+"PHerc0332_20251211183505_surface_m7_L2_th0.2.dbm.crossings.npz",
+"PHerc0332_20251211183505_surface_m7_L2_th0.2.extract.json",
+"PHerc0332_20251211183505_surface_m7_tta_L2_th0.3.dbm",
+"PHerc0332_20251211183505_surface_m7_tta_L2_th0.3.dbm.crossings.npz"
+],
+"PHerc0332/20251211183505/umbilicus/": [
+"umbilicus.json"
+],
+"PHerc0332/20251211183505/wc21/": [
+"inputs/",
+"results/",
+"scripts/",
+"README.md",
+"SHA256SUMS",
+"m1121seam22_wc21.vcobj"
+],
+"PHerc0343/": [
+"20250521140437/"
+],
+"PHerc0343/20250521140437/": [
+"tracks/"
+],
+"PHerc0343/20250521140437/tracks/": [
+"PHerc0343_20250521140437_surface_m7_L0_th0.2.dbm.vctracks/",
+"PHerc0343_20250521140437_surface_m7_L0_th0.2.dbm",
+"PHerc0343_20250521140437_surface_m7_L0_th0.2.dbm.crossings.npz",
+"PHerc0343_20250521140437_surface_m7_L0_th0.2.extract.json"
+]
+}

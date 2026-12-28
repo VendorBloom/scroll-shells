@@ -1,0 +1,7 @@
+PHerc1218 0 places with a number set by hand, none
+PHerc1218: brightness 104, body found on 97.8% of the rays, mask edge beyond it by 44 voxels (median)
+  brightness of air outside 54, commonest dark value inside 102
+  heart of the scroll beside the centre line by 45 voxels (median), 128 (90 %)
+  air 54, sense -1: 68% of 44 slices, -0.5 sheets a slice, 2.5 deviations
+  mass of one winding, inner middle outer third: [567. 574. 569.], disagreement per sheet 0.0185
+{"scroll": "PHerc1218", "volume": "20250521120456", "sense": -1, "sense_votes": 0.682, "slices": 656, "shell_filled": 0.558, "sense_deviations": 2.5, "number": {"count": 157603, "p10": 101.98, "median": 120.29, "p90": 164.92}, "weighed": {"count": 157603, "p10": 97.7, "median": 113.63, "p90": 168.37}, "density": {"count": 157603, "p10": 100.85, "median": 124.33, "p90": 171.13}, "weight": {"count": 157603, "p10": 94.32, "median": 115.28, "p90": 173.39}, "count_number": [113.0, 0.34], "count_weighed": [108.25, 0.35], "count_density": [112.0, 0.28]}

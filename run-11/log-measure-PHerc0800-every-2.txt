@@ -1,0 +1,5 @@
+PHerc0800 0 places with a number set by hand, none
+PHerc0800: brightness 91, body found on 93.5% of the rays, mask edge beyond it by 48 voxels (median)
+  brightness of air outside 52, commonest dark value inside 52
+  heart of the scroll beside the centre line by 50 voxels (median), 145 (90 %)
+  air 52, sense -1: 52% of 44 slices, -0.2 sheets a slice, 0.3 deviations

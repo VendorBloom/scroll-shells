@@ -1,0 +1,934 @@
+{
+"PHerc0332 20251211183505": {
+"shape": [
+33592,
+15761,
+15761
+],
+"z_direction_is_top_to_bottom": null,
+"left_handed_coordinates": false
+},
+"PHerc0332 20231201141544": {
+"shape": [
+22929,
+9414,
+9414
+],
+"z_direction_is_top_to_bottom": null,
+"left_handed_coordinates": false
+},
+"PHerc0332 20231117143551": {
+"shape": [
+9777,
+3550,
+3400
+],
+"z_direction_is_top_to_bottom": null,
+"left_handed_coordinates": false
+},
+"PHerc0332 20231027191953": {
+"shape": [
+22929,
+9414,
+9414
+],
+"z_direction_is_top_to_bottom": null,
+"left_handed_coordinates": false
+},
+"PHerc1592p 20261223090132": {
+"shape": [
+12875,
+7561,
+7561
+],
+"z_direction_is_top_to_bottom": null,
+"left_handed_coordinates": null
+},
+"PHerc1756p 20261223124147": {
+"shape": [
+5247,
+5644,
+5644
+],
+"z_direction_is_top_to_bottom": null,
+"left_handed_coordinates": null
+},
+"PHerc0846A 20260319102732": {
+"shape": [
+15137,
+29587,
+29587
+],
+"z_direction_is_top_to_bottom": null,
+"left_handed_coordinates": false
+},
+"PHerc0846A 20250728152254": {
+"shape": [
+14019,
+7726,
+7726
+],
+"z_direction_is_top_to_bottom": null,
+"left_handed_coordinates": false
+},
+"PHerc0175A 20250521115057": {
+"shape": [
+12748,
+9363,
+9363
+],
+"z_direction_is_top_to_bottom": true,
+"left_handed_coordinates": false
+},
+"PHerc0500P2 20250526151718": {
+"shape": [
+28096,
+18209,
+18209
+],
+"z_direction_is_top_to_bottom": true,
+"left_handed_coordinates": false
+},
+"PHerc0500P2 20250528085330": {
+"shape": [
+15838,
+9423,
+9423
+],
+"z_direction_is_top_to_bottom": true,
+"left_handed_coordinates": false
+},
+"PHerc0500P2 20250820143440": {
+"shape": [
+7057,
+4196,
+4196
+],
+"z_direction_is_top_to_bottom": true,
+"left_handed_coordinates": false
+},
+"PHerc0500P2 20250821110041": {
+"shape": [
+12320,
+10813,
+3891
+],
+"z_direction_is_top_to_bottom": true,
+"left_handed_coordinates": true
+},
+"PHerc0343 20250521140437": {
+"shape": [
+17998,
+8595,
+8595
+],
+"z_direction_is_top_to_bottom": false,
+"left_handed_coordinates": false
+},
+"PHerc0343 20261223155043": {
+"shape": [
+17999,
+8595,
+8595
+],
+"z_direction_is_top_to_bottom": null,
+"left_handed_coordinates": null
+},
+"PHercMANBp 20260427100434": {
+"shape": [
+35024,
+22137,
+20286
+],
+"z_direction_is_top_to_bottom": null,
+"left_handed_coordinates": false
+},
+"PHercMANBp 20251216152116": {
+"shape": [
+17148,
+12577,
+12577
+],
+"z_direction_is_top_to_bottom": null,
+"left_handed_coordinates": false
+},
+"PHerc0814 20260309142202": {
+"shape": [
+74568,
+23891,
+23891
+],
+"z_direction_is_top_to_bottom": true,
+"left_handed_coordinates": false
+},
+"PHerc0814 20250804134230": {
+"shape": [
+19390,
+5784,
+5784
+],
+"z_direction_is_top_to_bottom": true,
+"left_handed_coordinates": false
+},
+"PHerc0814 20261223201937": {
+"shape": [
+19981,
+5787,
+5787
+],
+"z_direction_is_top_to_bottom": null,
+"left_handed_coordinates": null
+},
+"PHerc0814 20260521123630": {
+"shape": [
+46721,
+22078,
+20284
+],
+"z_direction_is_top_to_bottom": true,
+"left_handed_coordinates": false
+},
+"PHerc0525 20261223084929": {
+"shape": [
+10304,
+8567,
+8567
+],
+"z_direction_is_top_to_bottom": null,
+"left_handed_coordinates": null
+},
+"PHerc0826 20250821151701": {
+"shape": [
+16920,
+8169,
+8169
+],
+"z_direction_is_top_to_bottom": true,
+"left_handed_coordinates": false
+},
+"PHerc0483B 20251124083638": {
+"shape": [
+11880,
+8343,
+8343
+],
+"z_direction_is_top_to_bottom": false,
+"left_handed_coordinates": false
+},
+"PHerc0211 20261223201402": {
+"shape": [
+19982,
+7949,
+7949
+],
+"z_direction_is_top_to_bottom": null,
+"left_handed_coordinates": null
+},
+"PHerc0211 20250821151803": {
+"shape": [
+19416,
+7948,
+7948
+],
+"z_direction_is_top_to_bottom": true,
+"left_handed_coordinates": false
+},
+"cass94snumero 20261223085728": {
+"shape": [
+11141,
+5446,
+5446
+],
+"z_direction_is_top_to_bottom": null,
+"left_handed_coordinates": null
+},
+"PHerc0490A 20250521151210": {
+"shape": [
+11698,
+9101,
+9101
+],
+"z_direction_is_top_to_bottom": null,
+"left_handed_coordinates": false
+},
+"PHerc0490A 20261223153121": {
+"shape": [
+11698,
+9101,
+9101
+],
+"z_direction_is_top_to_bottom": null,
+"left_handed_coordinates": null
+},
+"PHerc0306B 20250521133212": {
+"shape": [
+15898,
+8849,
+8849
+],
+"z_direction_is_top_to_bottom": true,
+"left_handed_coordinates": false
+},
+"PHerc0306B 20261202112005": {
+"shape": [
+15898,
+8849,
+8849
+],
+"z_direction_is_top_to_bottom": true,
+"left_handed_coordinates": false
+},
+"PHerc0813 20250821151723": {
+"shape": [
+16993,
+7947,
+7947
+],
+"z_direction_is_top_to_bottom": false,
+"left_handed_coordinates": false
+},
+"PHerc0813 20261223203449": {
+"shape": [
+17000,
+7949,
+7949
+],
+"z_direction_is_top_to_bottom": null,
+"left_handed_coordinates": null
+},
+"PHerc1218 20250521120456": {
+"shape": [
+23247,
+7593,
+7593
+],
+"z_direction_is_top_to_bottom": false,
+"left_handed_coordinates": false
+},
+"PHerc1218 20261223210333": {
+"shape": [
+23249,
+7593,
+7593
+],
+"z_direction_is_top_to_bottom": null,
+"left_handed_coordinates": null
+},
+"PHerc0125 20250821151825": {
+"shape": [
+20840,
+8387,
+8387
+],
+"z_direction_is_top_to_bottom": null,
+"left_handed_coordinates": false
+},
+"PHerc0125 20261202110721": {
+"shape": [
+20976,
+8387,
+8387
+],
+"z_direction_is_top_to_bottom": null,
+"left_handed_coordinates": false
+},
+"PHerc0125 20261223220532": {
+"shape": [
+20976,
+8388,
+8388
+],
+"z_direction_is_top_to_bottom": null,
+"left_handed_coordinates": null
+},
+"PHerc0175B 20261223152650": {
+"shape": [
+15899,
+9613,
+9613
+],
+"z_direction_is_top_to_bottom": null,
+"left_handed_coordinates": null
+},
+"PHerc0175B 20250521125822": {
+"shape": [
+15897,
+9613,
+9613
+],
+"z_direction_is_top_to_bottom": true,
+"left_handed_coordinates": false
+},
+"PHerc1482p 20261223084738": {
+"shape": [
+7222,
+6469,
+6469
+],
+"z_direction_is_top_to_bottom": null,
+"left_handed_coordinates": null
+},
+"PHercMAN5 20260311104824": {
+"shape": [
+31640,
+17495,
+17495
+],
+"z_direction_is_top_to_bottom": null,
+"left_handed_coordinates": false
+},
+"PHercParis3 20260427095331": {
+"shape": [
+68417,
+42403,
+42403
+],
+"z_direction_is_top_to_bottom": true,
+"left_handed_coordinates": false
+},
+"PHerc0343P 20260304131111": {
+"shape": [
+20714,
+13155,
+13155
+],
+"z_direction_is_top_to_bottom": true,
+"left_handed_coordinates": false
+},
+"PHerc0343P 20261223151716": {
+"shape": [
+5398,
+5057,
+5057
+],
+"z_direction_is_top_to_bottom": null,
+"left_handed_coordinates": null
+},
+"PHerc0343P 20250521134555": {
+"shape": null,
+"z_direction_is_top_to_bottom": true,
+"left_handed_coordinates": false
+},
+"PHerc0846B 20250804142305": {
+"shape": [
+13926,
+7859,
+7859
+],
+"z_direction_is_top_to_bottom": false,
+"left_handed_coordinates": false
+},
+"PHerc1451 20250521151225": {
+"shape": [
+17998,
+5815,
+5815
+],
+"z_direction_is_top_to_bottom": null,
+"left_handed_coordinates": false
+},
+"PHerc1451 20260319101107": {
+"shape": [
+59944,
+20811,
+20811
+],
+"z_direction_is_top_to_bottom": null,
+"left_handed_coordinates": false
+},
+"PHerc0358 20261223203033": {
+"shape": [
+15013,
+7783,
+7783
+],
+"z_direction_is_top_to_bottom": null,
+"left_handed_coordinates": null
+},
+"PHerc0358 20250821151737": {
+"shape": [
+14744,
+7783,
+7783
+],
+"z_direction_is_top_to_bottom": true,
+"left_handed_coordinates": false
+},
+"PHerc0608p 20261222180727": {
+"shape": [
+6674,
+5747,
+5747
+],
+"z_direction_is_top_to_bottom": null,
+"left_handed_coordinates": null
+},
+"PHercMANB 20260323091048": {
+"shape": [
+72681,
+26723,
+26723
+],
+"z_direction_is_top_to_bottom": false,
+"left_handed_coordinates": false
+},
+"PHerc0841 20260319124803": {
+"shape": [
+15121,
+30469,
+30469
+],
+"z_direction_is_top_to_bottom": true,
+"left_handed_coordinates": false
+},
+"PHerc0841 20250821151531": {
+"shape": [
+19400,
+7703,
+7703
+],
+"z_direction_is_top_to_bottom": true,
+"left_handed_coordinates": false
+},
+"PHerc0191 20261223220531": {
+"shape": [
+18989,
+8388,
+8388
+],
+"z_direction_is_top_to_bottom": null,
+"left_handed_coordinates": null
+},
+"PHerc0191 20250821151635": {
+"shape": [
+18977,
+8387,
+8387
+],
+"z_direction_is_top_to_bottom": false,
+"left_handed_coordinates": false
+},
+"PHerc1299 20260309130042": {
+"shape": [
+49233,
+20579,
+20579
+],
+"z_direction_is_top_to_bottom": true,
+"left_handed_coordinates": false
+},
+"PHerc0800 20250521135224": {
+"shape": [
+24298,
+9867,
+9867
+],
+"z_direction_is_top_to_bottom": false,
+"left_handed_coordinates": false
+},
+"PHerc0139 20260319133050": {
+"shape": [
+15137,
+26061,
+26061
+],
+"z_direction_is_top_to_bottom": true,
+"left_handed_coordinates": false
+},
+"PHerc0139 20251107135911": {
+"shape": [
+20961,
+6621,
+6621
+],
+"z_direction_is_top_to_bottom": true,
+"left_handed_coordinates": false
+},
+"PHerc0139 20251107132835": {
+"shape": [
+20961,
+6621,
+6621
+],
+"z_direction_is_top_to_bottom": true,
+"left_handed_coordinates": false
+},
+"PHerc0139 20260102150214": {
+"shape": [
+76953,
+26511,
+26511
+],
+"z_direction_is_top_to_bottom": true,
+"left_handed_coordinates": false
+},
+"PHerc0139 20250822062710": {
+"shape": [
+15137,
+26061,
+26061
+],
+"z_direction_is_top_to_bottom": true,
+"left_handed_coordinates": false
+},
+"PHerc0139 20250820105138": {
+"shape": [
+19393,
+26105,
+26105
+],
+"z_direction_is_top_to_bottom": true,
+"left_handed_coordinates": false
+},
+"PHerc0139 20250728140407": {
+"shape": [
+20974,
+6621,
+6621
+],
+"z_direction_is_top_to_bottom": true,
+"left_handed_coordinates": false
+},
+"PHerc0139 20261223220525": {
+"shape": [
+20975,
+6624,
+6624
+],
+"z_direction_is_top_to_bottom": null,
+"left_handed_coordinates": null
+},
+"PHerc0139 20260413113053": {
+"shape": [
+19297,
+35971,
+32318
+],
+"z_direction_is_top_to_bottom": true,
+"left_handed_coordinates": false
+},
+"PHerc0139 20260319133554": {
+"shape": [
+19368,
+26105,
+26105
+],
+"z_direction_is_top_to_bottom": true,
+"left_handed_coordinates": false
+},
+"PHerc0139 20260930100252": {
+"shape": [
+76945,
+26511,
+26511
+],
+"z_direction_is_top_to_bottom": true,
+"left_handed_coordinates": false
+},
+"PHerc0490B 20250521151215": {
+"shape": [
+10648,
+8343,
+8343
+],
+"z_direction_is_top_to_bottom": null,
+"left_handed_coordinates": false
+},
+"PHerc0490B 20261223160523": {
+"shape": [
+10649,
+8343,
+8343
+],
+"z_direction_is_top_to_bottom": null,
+"left_handed_coordinates": null
+},
+"PHerc0483A 20261223153213": {
+"shape": [
+15898,
+8849,
+8849
+],
+"z_direction_is_top_to_bottom": null,
+"left_handed_coordinates": null
+},
+"PHerc0483A 20250521140913": {
+"shape": [
+15898,
+8849,
+8849
+],
+"z_direction_is_top_to_bottom": true,
+"left_handed_coordinates": false
+},
+"PHerc1667 20231107190228": {
+"shape": [
+26132,
+7960,
+8120
+],
+"z_direction_is_top_to_bottom": false,
+"left_handed_coordinates": false
+},
+"PHerc1667 20260323082859": {
+"shape": [
+42209,
+22122,
+20276
+],
+"z_direction_is_top_to_bottom": true,
+"left_handed_coordinates": false
+},
+"PHerc1667 20231117161658": {
+"shape": [
+11173,
+3340,
+3440
+],
+"z_direction_is_top_to_bottom": false,
+"left_handed_coordinates": false
+},
+"PHerc1667 20251217075048": {
+"shape": [
+37076,
+15229,
+15229
+],
+"z_direction_is_top_to_bottom": true,
+"left_handed_coordinates": false
+},
+"PHerc0257 20250821151750": {
+"shape": [
+18872,
+8388,
+8388
+],
+"z_direction_is_top_to_bottom": false,
+"left_handed_coordinates": false
+},
+"PHerc0257 20261223202814": {
+"shape": [
+18988,
+8388,
+8388
+],
+"z_direction_is_top_to_bottom": null,
+"left_handed_coordinates": null
+},
+"PHerc1585p 20261223084857": {
+"shape": [
+10538,
+8166,
+8166
+],
+"z_direction_is_top_to_bottom": null,
+"left_handed_coordinates": null
+},
+"PHercParis4 20260608103018": {
+"shape": [
+59969,
+36006,
+32354
+],
+"z_direction_is_top_to_bottom": false,
+"left_handed_coordinates": false
+},
+"PHercParis4 20230206171837": {
+"shape": [
+10529,
+7812,
+8316
+],
+"z_direction_is_top_to_bottom": false,
+"left_handed_coordinates": true
+},
+"PHercParis4 20260310170716": {
+"shape": [
+4071,
+2264,
+2264
+],
+"z_direction_is_top_to_bottom": false,
+"left_handed_coordinates": false
+},
+"PHercParis4 20260310173927": {
+"shape": [
+4066,
+2264,
+2264
+],
+"z_direction_is_top_to_bottom": null,
+"left_handed_coordinates": false
+},
+"PHercParis4 20230205180739": {
+"shape": [
+14258,
+7888,
+8096
+],
+"z_direction_is_top_to_bottom": false,
+"left_handed_coordinates": true
+},
+"PHercParis4 20260411134726": {
+"shape": [
+75784,
+32693,
+32693
+],
+"z_direction_is_top_to_bottom": false,
+"left_handed_coordinates": false
+},
+"PHercParis4 20260323153942": {
+"shape": [
+6625,
+8431,
+8431
+],
+"z_direction_is_top_to_bottom": false,
+"left_handed_coordinates": false
+},
+"PHerc0268 20261223214137": {
+"shape": [
+14848,
+12145,
+12145
+],
+"z_direction_is_top_to_bottom": null,
+"left_handed_coordinates": null
+},
+"PHerc0268 20251110183117": {
+"shape": [
+14833,
+12145,
+12145
+],
+"z_direction_is_top_to_bottom": false,
+"left_handed_coordinates": false
+},
+"PHerc1545 20250821151648": {
+"shape": [
+20961,
+7506,
+7506
+],
+"z_direction_is_top_to_bottom": true,
+"left_handed_coordinates": false
+},
+"PHerc1447 20261223155235": {
+"shape": [
+24298,
+8343,
+8343
+],
+"z_direction_is_top_to_bottom": null,
+"left_handed_coordinates": null
+},
+"PHerc1447 20261223111419": {
+"shape": [
+23878,
+8732,
+8732
+],
+"z_direction_is_top_to_bottom": null,
+"left_handed_coordinates": null
+},
+"PHerc1447 20250521151220": {
+"shape": [
+24297,
+8343,
+8343
+],
+"z_direction_is_top_to_bottom": true,
+"left_handed_coordinates": false
+},
+"PHerc1203 20261223201356": {
+"shape": [
+18987,
+6845,
+6845
+],
+"z_direction_is_top_to_bottom": null,
+"left_handed_coordinates": null
+},
+"PHerc1203 20260319130212": {
+"shape": [
+15137,
+26493,
+26493
+],
+"z_direction_is_top_to_bottom": null,
+"left_handed_coordinates": false
+},
+"PHerc1203 20250820131727": {
+"shape": [
+18977,
+6844,
+6844
+],
+"z_direction_is_top_to_bottom": null,
+"left_handed_coordinates": false
+},
+"PHerc0172 20241024131839": {
+"shape": [
+20820,
+6700,
+9100
+],
+"z_direction_is_top_to_bottom": false,
+"left_handed_coordinates": false
+},
+"PHerc0172 20261206143101": {
+"shape": [
+20820,
+6700,
+9100
+],
+"z_direction_is_top_to_bottom": false,
+"left_handed_coordinates": false
+},
+"PHerc0172 20241024131838": {
+"shape": [
+21000,
+6700,
+9100
+],
+"z_direction_is_top_to_bottom": false,
+"left_handed_coordinates": false
+},
+"PHerc0009B 20250521125136": {
+"shape": [
+9598,
+7837,
+7837
+],
+"z_direction_is_top_to_bottom": true,
+"left_handed_coordinates": false
+},
+"PHerc0009B 20250820154339": {
+"shape": [
+29112,
+28259,
+28259
+],
+"z_direction_is_top_to_bottom": true,
+"left_handed_coordinates": false
+},
+"PHerc0009B 20261223152530": {
+"shape": [
+9597,
+7837,
+7837
+],
+"z_direction_is_top_to_bottom": null,
+"left_handed_coordinates": null
+},
+"PHerc0009B 20260319104112": {
+"shape": [
+29112,
+28259,
+28259
+],
+"z_direction_is_top_to_bottom": true,
+"left_handed_coordinates": false
+}
+}

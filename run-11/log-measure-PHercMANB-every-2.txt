@@ -1,0 +1,26 @@
+PHercMANB 0 places with a number set by hand, none
+PHercMANB: brightness 73, body found on 97.4% of the rays, mask edge beyond it by 48 voxels (median)
+  brightness of air outside 38, commonest dark value inside 44
+  heart of the scroll beside the centre line by 52 voxels (median), 93 (90 %)
+  air 38, sense +1: 77% of 44 slices, +1.0 sheets a slice, 3.1 deviations
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/runner/work/scroll-shells/scroll-shells/scrollshells/__main__.py", line 3, in <module>
+    main()
+    ~~~~^^
+  File "/home/runner/work/scroll-shells/scroll-shells/scrollshells/cli.py", line 29, in main
+    report.study(args.scroll, folder, os.path.join(args.out, args.scroll), args.every)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/scroll-shells/scroll-shells/scrollshells/report.py", line 108, in study
+    picture.pictures(name, p.z[rows], p.centre[rows], rows_, os.path.join(out, "pictures"))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/scroll-shells/scroll-shells/scrollshells/picture.py", line 65, in pictures
+    files.imsave(os.path.join(out, f"slice-{z[n]}.png"), np.clip(slice_picture(s, ct, z[n], centre[n], shells, step=small), 0, 1))
+                                                                 ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/scroll-shells/scroll-shells/scrollshells/picture.py", line 37, in slice_picture
+    level = ct[scroll.level + int(np.log2(step))]
+            ~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+IndexError: list index out of range
+  mass of one winding, inner middle outer third: [624. 630. 593.], disagreement per sheet 0.0097
+{"scroll": "PHercMANB", "volume": "20260323091048", "sense": 1, "sense_votes": 0.773, "slices": 541, "shell_filled": 0.6, "sense_deviations": 3.1, "number": {"count": 135461, "p10": 42.75, "median": 50.21, "p90": 57.8}, "weighed": {"count": 135461, "p10": 46.49, "median": 54.78, "p90": 60.78}, "density": {"count": 135461, "p10": 44.68, "median": 53.87, "p90": 63.46}, "weight": {"count": 135461, "p10": 45.01, "median": 54.88, "p90": 63.24}, "count_number": [49.0, 0.76], "count_weighed": [55.0, 0.85], "count_density": [52.0, 0.64]}
