@@ -80,9 +80,9 @@ def lengths(count, pairs):
     return np.bincount(name)[name]
 
 
-def to_sheet(edge, ray, at, length, inside=28.0, beyond=8.0, least=40):
+def to_sheet(edge, ray, at, length, inside=36.0, beyond=8.0, least=24):
     """Move the edge of a slice to the outermost sheet of the prediction within reach that goes on for a while.
-    `ray`, `at`, `length`: its runs and how far their sheets go on (40 runs are 10 degrees)."""
+    `ray`, `at`, `length`: its runs and how far their sheets go on (24 runs are 6 degrees)."""
     every = SHEET_RAYS // RAYS
     row = ray // every
     near = (at < edge[row] + beyond) & (at > edge[row] - inside) & (length >= least)

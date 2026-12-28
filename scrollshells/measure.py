@@ -91,13 +91,17 @@ def measure(folder, out, places=None, every=1, workers=4, say=print):
     edge, mask, threshold = shell.outline(p)
     say(f"{p.name}: brightness {threshold}, body found on {np.isfinite(edge).mean():.1%} of the rays, "
         f"mask edge beyond it by {np.nanmedian(mask - edge):.0f} voxels (median)", flush=True)
-    dark = np.zeros(256)
-    for n in np.linspace(0, len(p.z) - 1, 60).astype(int):  # brightness of the air inside the scroll: its commonest value
+    dark = np.zeros((2, 256))  # brightness of air: its commonest value between the body and the edge of the mask
+    for n in np.linspace(0, len(p.z) - 1, 60).astype(int):
         ct = p.get("ct", n)
-        inside = np.arange(ct.shape[1])[None] * FINE < np.nan_to_num(edge[n])[:, None] - 40
-        dark += np.bincount(ct[inside], minlength=256)
-    dark[0] = 0
-    air = float(np.argmax(np.convolve(dark[:threshold + 1], np.ones(5) / 5, "same")))
+        r, rim = (np.arange(ct.shape[1])[None] + 0.5) * FINE, np.nan_to_num(edge[n], nan=1e9)[:, None]
+        for k, there in enumerate(((r > rim + 10) & (r < mask[n][:, None] - 6), r < rim - 40)):
+            dark[k] += np.bincount(ct[there], minlength=256)
+    dark[:, 0] = 0
+    air, within = (float(np.argmax(np.convolve(d[:threshold + 1], np.ones(5) / 5, "same"))) for d in dark)
+    if dark[0].sum() < 5000:
+        air = within
+    say(f"  brightness of air outside {air:.0f}, commonest dark value inside {within:.0f}")
     use = np.arange(0, len(p.z), every)
     where, table = near_slices(p, places) if places is not None and len(places) else (np.zeros(0, int), None)
     with ProcessPoolExecutor(workers, initializer=_open, initargs=(folder,)) as pool:
