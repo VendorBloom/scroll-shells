@@ -88,26 +88,17 @@ jobs:
           code=${PIPESTATUS[0]}
           { echo "### $NAME"; if ls out/summary*.md >/dev/null 2>&1; then cat out/summary*.md; else echo '```'; tail -25 "out/log-$NAME.txt"; echo '```'; fi; } >> "$GITHUB_STEP_SUMMARY"
           exit "$code"
-      - uses: actions/upload-artifact@v4
+      - name: keep the results
         if: always()
-        with: {name: "out-${{ matrix.job.name }}", path: out}
-
-  collect:
-    needs: [unpack, run]
-    if: always() && needs.unpack.outputs.jobs != '[]' && needs.unpack.result == 'success'
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
-        with: {path: /tmp/got, pattern: out-*, merge-multiple: true}
-      - run: |
+        run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for attempt in 1 2 3 4 5; do
-            git fetch -q origin results && git checkout -fqB results origin/results || { git checkout -q --orphan results && git rm -rfq . ; }
-            mkdir -p "run-$GITHUB_RUN_NUMBER" && cp -r /tmp/got/. "run-$GITHUB_RUN_NUMBER/"
-            git add -A "run-$GITHUB_RUN_NUMBER" && git commit -qm "Results of run $GITHUB_RUN_NUMBER"
-            git push -q origin results && exit 0
-            sleep $((RANDOM % 9 + 2)); git checkout -q --detach; git branch -D results
+          for attempt in $(seq 1 15); do
+            git fetch -q --depth 1 origin results && rm -rf /tmp/results && git worktree prune && git worktree add -q --detach /tmp/results FETCH_HEAD
+            mkdir -p "/tmp/results/run-$GITHUB_RUN_NUMBER" && cp -r out/. "/tmp/results/run-$GITHUB_RUN_NUMBER/"
+            git -C /tmp/results add -A "run-$GITHUB_RUN_NUMBER"
+            git -C /tmp/results commit -qm "Run $GITHUB_RUN_NUMBER: ${{ matrix.job.name }}"
+            git -C /tmp/results push -q origin HEAD:results && exit 0
+            sleep $((RANDOM % 15 + 3))
           done
           exit 1
