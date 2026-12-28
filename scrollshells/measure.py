@@ -28,6 +28,24 @@ def vote(n):
     return (turns.solve(s, -1)[1] - turns.solve(s, 1)[1]) / 2
 
 
+def swirl(job):
+    return turns.once_around(_p, *job)
+
+
+def around(pool, rows, edge, zones=((0.2, 0.45), (0.45, 0.7), (0.7, 0.92))):
+    """Windings gained on one way around: for each slice the middle value, and for three zones from inside to outside
+    mean and standard error over the slices (ten neighbouring slices count as one)."""
+    got = list(pool.map(swirl, [(int(n), edge[n]) for n in rows], chunksize=4))
+    table = np.array([[np.median(g[k, 1]) if (k := (g[:, 0] >= a) & (g[:, 0] < b)).sum() > 9 else np.nan
+                       for a, b in ((0.2, 0.92), *zones)] for g in got])
+    block = np.arange(len(table)) // 10
+    out = []
+    for column in table.T:
+        v = np.array([np.nanmean(column[block == b]) for b in np.unique(block) if np.isfinite(column[block == b]).any()])
+        out.append((float(v.mean()), float(v.std(ddof=1) / np.sqrt(len(v)))) if len(v) > 2 else (np.nan, np.nan))
+    return table, out
+
+
 def slice_numbers(job):
     """Shell radius and winding numbers of one slice."""
     n, edge, sense, air, mass, places = job

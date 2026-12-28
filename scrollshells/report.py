@@ -81,3 +81,23 @@ def study(name, folder, out, every=1, draw=True):
 
         rows_ = [(got["shell"], picture.OURS)] if t is None else [(t, picture.THEIRS), (got["shell"], picture.OURS)][::-1]
         picture.pictures(name, p.z[rows], p.centre[rows], rows_, os.path.join(out, "pictures"))
+
+
+def sense(folder, out):
+    """Which way the sheet of a scroll goes, from its normals alone."""
+    from concurrent.futures import ProcessPoolExecutor
+
+    from . import measure as m
+    from . import shell
+    from .sample import Polar
+
+    p = Polar(folder)
+    edge, _, _ = shell.outline(p)
+    with ProcessPoolExecutor(4, initializer=m._open, initargs=(folder,)) as pool:
+        table, (whole, *zones) = m.around(pool, np.arange(len(p.z)), edge)
+    facts = {"scroll": p.name, "slices": len(p.z), "windings_gained": np.round(whole, 3).tolist(), "zones": np.round(zones, 3).tolist(),
+             "slices_same_sign": round(float(np.mean(np.sign(table[:, 0][np.isfinite(table[:, 0])]) == np.sign(whole[0]))), 3)}
+    os.makedirs(out, exist_ok=True)
+    with open(os.path.join(out, "around.json"), "w") as f:
+        json.dump(facts, f)
+    print(json.dumps(facts))

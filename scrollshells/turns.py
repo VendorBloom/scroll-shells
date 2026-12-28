@@ -185,3 +185,29 @@ def solve(s, sense, heavy=None, by_weight=False):
     else:
         x, cost = settled(s, sense, around, *s.outwards(heavy), s.level)
     return x + sense * s.angle / TURN, cost
+
+
+def once_around(p, n, edge, step=16.0, starts=6):
+    """Follow the published sheet normals once around the centre from many places of a slice: how many windings farther
+    out (+) or in (-) one arrives. For a sheet that moves outwards as the angle grows this is +1, for the other sense -1. If the density counts too many or too
+    few windings, it shows here by how much. Rows of (start, as a share of the scroll's radius there; windings gained)."""
+    across, along = p.get("across", n) / 127.0, p.get("along", n) / 127.0
+    good = np.abs(across) > 0.3
+    slope = np.where(good, -along / np.where(good, across, 1), 0.0).clip(-2, 2)
+    level = np.cumsum(p.get("density", n) * p.unit * np.abs(across) * FINE, 1)
+    width, turn = slope.shape[1], TURN / RAYS
+    out = []
+    for begin in range(0, RAYS, RAYS // starts):
+        far = edge[begin]
+        if not np.isfinite(far):
+            continue
+        r = np.arange(0.2 * far, 0.92 * far, step)
+        first, alive = level[begin, (r / FINE).astype(int)], np.ones(len(r), bool)
+        for k in range(RAYS):
+            j = (begin + k) % RAYS
+            half = r * (1 + slope[j, np.clip(r / FINE, 0, width - 1).astype(int)] * turn / 2)
+            r = r + half * slope[j, np.clip(half / FINE, 0, width - 1).astype(int)] * turn
+            alive &= (r > 20) & (r < np.nan_to_num(edge[(j + 1) % RAYS], nan=1e9))
+        if alive.any():
+            out.append(np.column_stack([np.arange(0.2 * far, 0.92 * far, step) / far, level[begin, np.clip(r / FINE, 0, width - 1).astype(int)] - first])[alive])
+    return np.concatenate(out) if out else np.zeros((0, 2))
