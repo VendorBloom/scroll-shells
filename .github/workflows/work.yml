@@ -51,7 +51,8 @@ jobs:
                   continue
               assert re.fullmatch(r"[A-Za-z0-9 _./:=,+-]+", line), line
               name = re.sub(r"[^A-Za-z0-9.]+", "-", line.replace("-m scrollshells ", "").replace("tools/", "").replace(".py", "")).strip("-")[:80]
-              jobs.append({"name": name, "command": line})
+              scroll = re.search(r"PHerc[A-Za-z0-9]+", line)
+              jobs.append({"name": name, "command": line, "scroll": scroll.group(0) if scroll else ""})
           print("jobs=" + json.dumps(jobs))
           print("sha=" + subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip())
           PY
@@ -73,6 +74,11 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.13", cache: pip, cache-dependency-path: pyproject.toml}
       - run: pip install -q ".[test,picture]"
+      - uses: actions/cache@v4  # what was read from the scroll once is not read again
+        if: matrix.job.scroll != ''
+        with:
+          path: "cache/${{ matrix.job.scroll }}"
+          key: "polar-${{ matrix.job.scroll }}-${{ hashFiles('scrollshells/sample.py', 'scrollshells/inputs.py') }}"
       - env:
           NAME: ${{ matrix.job.name }}
           COMMAND: ${{ matrix.job.command }}
