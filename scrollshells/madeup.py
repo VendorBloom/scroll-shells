@@ -19,12 +19,12 @@ class MadeUp:
     """Slices of a made-up scroll, offered like `sample.Polar`.
 
     windings: turns of the sheet; sense +1: the sheet moves outwards as the angle grows; squeeze: how much flatter
-    one side is; missing: share of the sheets the prediction misses, in patches; low: factor on the density;
+    one side is; split: share of the inner sheets that have come apart into two leaves; missing: share of the sheets the prediction misses, in patches; low: factor on the density;
     lost: outer turns broken off over a third of the circle; crumb: a loose piece outside."""
 
     um, level, unit, name, volume, axis_from = 9.362, 0, 0.001, "made-up", "none", "exact"
 
-    def __init__(self, windings=40, pitch=13.0, sense=1, squeeze=0.3, missing=0.1, low=1.0, lost=0, crumb=True, slices=2,
+    def __init__(self, windings=40, pitch=13.0, sense=1, squeeze=0.3, missing=0.1, low=1.0, lost=0, split=0.0, crumb=True, slices=2,
                  thick=8.0, seed=0, blur=3.0):
         rng = np.random.default_rng(seed)
         self.windings, self.sense, self.lost = windings, sense, lost
@@ -37,6 +37,7 @@ class MadeUp:
         yy, xx = np.mgrid[0:2 * half, 0:2 * half].astype(np.float32)
         gaps = np.stack([noise(rng, 720, 14) for _ in range(windings + 3)])
         cut = np.quantile(gaps, 1 - missing) if missing else np.inf
+        splits = np.stack([noise(rng, 720, 9) for _ in range(windings + 3)])
         bumps = 0.02 * noise(rng, 7200, 7)
         for n in range(slices):
             y, x = yy + 0.5 - self.centre[n, 0], xx + 0.5 - self.centre[n, 1]
@@ -55,8 +56,16 @@ class MadeUp:
                 last[(a > 2.5) & (a < 4.6)] = windings - lost
             there = (far <= last) & (far > 0.8)
             paper = there & (away < thick / 2)
+            leaves = np.zeros_like(there)
+            if split:  # two half sheets with air between them, and a prediction and a density that take them for two
+                open_ = splits[np.clip(k, 0, windings + 2), (a * 720 / (2 * np.pi)).astype(int) % 720]
+                aside = np.clip((open_ - np.quantile(splits, 1 - split)) * 25, 0, 0.27 / dense) * (k < 0.4 * windings)
+                leaves = there & (aside > 3)
+                near = np.abs(np.abs(turn - k) / dense - aside)
+                paper = np.where(leaves, there & (near < thick / 4), paper)
+                away = np.where(leaves, near, away)
             hidden = gaps[np.clip(k, 0, windings + 2), (a * 720 / (2 * np.pi)).astype(int) % 720] > cut
-            sheet = there & (away < 2.3) & ~hidden
+            sheet = there & (away < np.where(leaves, 1.6, 2.3)) & ~hidden
             close = there & (dense > 1 / 7.0)  # the prediction runs sheets together where they lie close
             sheet |= close & (rng.random(sheet.shape) < 0.5)
             body = level <= last + 1.2
@@ -72,7 +81,7 @@ class MadeUp:
             size = np.maximum(np.hypot(uy, ux), 1e-6)
             uy, ux = uy / size, ux / size
             uy, ux = uy * np.cos(tilt) + ux * np.sin(tilt), ux * np.cos(tilt) - uy * np.sin(tilt)
-            density = np.where(small(ct) > 0, np.clip(small(dense) * low * 1000 * rng.normal(1, 0.1, flip.shape), 1, 255), 0)
+            density = np.where(small(ct) > 0, np.clip(small(np.where(leaves, 1.7, 1) * dense) * low * 1000 * rng.normal(1, 0.1, flip.shape), 1, 255), 0)
             planes = {"sheet": sheet, "ct": small(ct), "grad_mag": density,
                       "nx": np.rint(128 + 127 * ux * flip), "ny": np.rint(128 + 127 * uy * flip)}
             self.parts.append(polar(planes, self.centre[n], self.reach))

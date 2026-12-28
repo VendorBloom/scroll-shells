@@ -11,6 +11,8 @@ from __future__ import annotations
 
 import numpy as np
 from scipy import ndimage
+from scipy.sparse import coo_matrix
+from scipy.sparse.csgraph import connected_components
 
 from .sample import FINE, RAYS, SHEET_RAYS
 
@@ -72,11 +74,18 @@ def outline(p, threshold=None):
     return np.where(out > 0, out, EMPTY), mask, threshold
 
 
-def to_sheet(p, n, edge, ray, at, inside=28.0, beyond=8.0):
-    """Move the edge of slice n to the outermost sheet of the prediction within reach. `ray`, `at`: its runs."""
+def lengths(count, pairs):
+    """For every run the number of runs in its sheet, as far as the links around hold together."""
+    _, name = connected_components(coo_matrix((np.ones(len(pairs)), pairs.T), (count, count)), directed=False)
+    return np.bincount(name)[name]
+
+
+def to_sheet(edge, ray, at, length, inside=28.0, beyond=8.0, least=40):
+    """Move the edge of a slice to the outermost sheet of the prediction within reach that goes on for a while.
+    `ray`, `at`, `length`: its runs and how far their sheets go on (40 runs are 10 degrees)."""
     every = SHEET_RAYS // RAYS
     row = ray // every
-    near = (at < edge[row] + beyond) & (at > edge[row] - inside)
+    near = (at < edge[row] + beyond) & (at > edge[row] - inside) & (length >= least)
     best = np.full(RAYS, EMPTY)
     top = np.full(SHEET_RAYS, -1.0)
     np.maximum.at(top, ray[near], at[near])

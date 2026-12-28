@@ -96,11 +96,38 @@ class Slice:
         pairs = np.concatenate(found) if found else np.zeros((0, 2), int)
         return pairs, self.ray[pairs[:, 1]] < self.ray[pairs[:, 0]]
 
-    def outwards(self):
-        """For the links to the next sheet on the same ray: whole windings between the two, and how clear that number is."""
+    def leaves(self, heavy, light=0.75):
+        """Links that close split sheets: where one of two neighbouring runs goes on and the other ends at the same sheet,
+        and there is too little papyrus between the two for a winding, both belong to that sheet."""
+        count, big = len(self.ray), 1 << 20
+        place = self.ray * big + self.at
+        found = []
+        for (a, b), turn in ((self.pairs[0].T, 1), (self.pairs[0].T[::-1], -1)):
+            goes, comes = np.full(count, -1), np.full(count, -1)
+            goes[a], comes[b] = b, a
+            i = np.flatnonzero(goes < 0)
+            want = (self.ray[i] + turn) % SHEET_RAYS * big + np.clip(self.at[i] * (1 + turn * self.slope[i] * TURN / SHEET_RAYS), 0, big - 1)
+            pos = np.clip(np.searchsorted(place, want), 1, count - 1)
+            best = np.where(np.abs(place[pos - 1] - want) < np.abs(place[pos] - want), pos - 1, pos)
+            other = comes[best]  # the neighbour that goes on
+            ok = (np.abs(place[best] - want) < 0.5 * np.maximum(self.length[i], self.length[best]) + 1.5) & (np.abs(other - i) == 1)
+            ok &= (other >= 0) & (np.abs(heavy[other] - heavy[i]) < light)
+            i, best = i[ok], best[ok]
+            found.append(np.column_stack([i, best] if turn > 0 else [best, i]))
+        pairs = np.concatenate(found)
+        return pairs, self.ray[pairs[:, 1]] < self.ray[pairs[:, 0]]
+
+    def outwards(self, heavy=None):
+        """For the links to the next sheet on the same ray: whole windings between the two, and how clear that number is.
+        `heavy`: windings from the centre to every run by the weight of the papyrus in between. Where there is too little
+        papyrus for the step the density asks for, the two may be leaves of one split sheet: then the step hardly counts,
+        and what decides is whether the two join elsewhere."""
         between = self.level[self.next[:, 1]] - self.level[self.next[:, 0]]
         whole = np.maximum(np.rint(between), 0)
-        return whole, 1 - 2 * np.abs(between - whole).clip(0, 0.45)
+        clear = 1 - 2 * np.abs(between - whole).clip(0, 0.45)
+        if heavy is not None:
+            clear = clear * np.clip((heavy[self.next[:, 1]] - heavy[self.next[:, 0]]) / np.maximum(whole, 1) * 2.5 - 1, 0.1, 1)
+        return whole, clear
 
 
 def settle(count, pairs, steps, weight, centre, target, pull, mild=None, rounds=14, start=None):
@@ -130,10 +157,11 @@ def settle(count, pairs, steps, weight, centre, target, pull, mild=None, rounds=
     return x, cost
 
 
-def settled(s, sense, steps, whole, clear, start, same=1.0, following=0.12, pull=0.02, mild=0.0):
-    """Numbers for the runs of a slice. steps: along the links around; whole: along the links outwards, clear: how much
-    those count; start: windings between the centre and the first sheet of each ray."""
-    pairs, crossing = s.pairs
+def settled(s, sense, around, whole, clear, start, same=1.0, following=0.12, pull=0.02, mild=0.0):
+    """Numbers for the runs of a slice. around: links to the same sheet, and which of them cross angle zero; whole: steps
+    along the links outwards, clear: how much those count; start: windings from the centre to the first sheet of a ray."""
+    pairs, crossing = around
+    steps = np.where(crossing, float(sense), 0.0)
     first = np.flatnonzero(np.append(True, np.diff(s.ray) != 0))
     links = np.concatenate([pairs, s.next])
     weight = np.concatenate([np.full(len(pairs), same), following * clear])
@@ -142,16 +170,18 @@ def settled(s, sense, steps, whole, clear, start, same=1.0, following=0.12, pull
                   start[first] - sense * s.angle[first] / TURN, np.full(len(first), pull), soft)
 
 
-def solve(s, sense, heavy=None):
+def solve(s, sense, heavy=None, by_weight=False):
     """Winding numbers of all sheets of a slice, for sheets that move outwards (+1) or inwards (-1) as the angle grows.
 
     The number of a sheet at angle a counts the windings from the centre; it grows by sense * a / 360 degrees on the
-    way around, like the numbers of the published fits. Without `heavy` the steps between neighbouring sheets are whole
-    numbers. With it (windings from the centre to every run after another measure, such as the weight of the papyrus
-    in between) they are what that measure says. Returns the numbers and the sum of disagreements."""
-    steps = np.where(s.pairs[1], float(sense), 0.0)
-    if heavy is None:
-        x, cost = settled(s, sense, steps, *s.outwards(), s.level)
+    way around, like the numbers of the published fits. The steps between neighbouring sheets are whole numbers after the
+    density, or, `by_weight`, what the weight of the papyrus between them says (`heavy`, in windings from the centre to
+    every run). Returns the numbers and the sum of disagreements."""
+    around = s.pairs
+    if heavy is not None:
+        around = tuple(np.concatenate(both) for both in zip(around, s.leaves(heavy)))
+    if by_weight:
+        x, cost = settled(s, sense, around, heavy[s.next[:, 1]] - heavy[s.next[:, 0]], np.ones(len(s.next)), heavy, mild=0.5)
     else:
-        x, cost = settled(s, sense, steps, heavy[s.next[:, 1]] - heavy[s.next[:, 0]], np.ones(len(s.next)), heavy, mild=0.5)
+        x, cost = settled(s, sense, around, *s.outwards(heavy), s.level)
     return x + sense * s.angle / TURN, cost

@@ -48,7 +48,7 @@ def against_shell(ours, points, p):
     return theirs
 
 
-def study(name, folder, out, every=1):
+def study(name, folder, out, every=1, draw=True):
     from .sample import Polar
 
     level = Polar(folder).level
@@ -71,6 +71,13 @@ def study(name, folder, out, every=1):
             d = got[what] - t
             facts[f"{what}_minus_published"] = spread(d, 1) | {"median_abs": round(float(np.nanmedian(np.abs(d))), 1), "within_15": round(float(np.nanmean(np.abs(d[np.isfinite(d)]) < 15)), 3)}
         np.savez_compressed(os.path.join(out, "published_shell.npz"), r=t.astype(np.float32))
+    else:
+        t = None
     with open(os.path.join(out, "facts.json"), "w") as f:
         json.dump(facts, f, indent=1)
-    print(json.dumps(facts))
+    print(json.dumps({k: v for k, v in facts.items() if k != "by_height"}))
+    if draw:
+        from . import picture
+
+        rows_ = [(got["shell"], picture.OURS)] if t is None else [(t, picture.THEIRS), (got["shell"], picture.OURS)][::-1]
+        picture.pictures(name, p.z[rows], p.centre[rows], rows_, os.path.join(out, "pictures"))

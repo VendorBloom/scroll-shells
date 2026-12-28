@@ -34,8 +34,7 @@ def slice_numbers(job):
     s = turns.Slice(_p, n)
     if len(s.ray) < 500:
         return None
-    at_sheet = shell.to_sheet(_p, n, edge, s.ray, s.at)
-    x, cost = turns.solve(s, sense)
+    at_sheet = shell.to_sheet(edge, s.ray, s.at, shell.lengths(len(s.ray), s.pairs[0]))
     ct = _p.get("ct", n).astype(np.float32)
     weight = np.where(ct > 0, ct - air, 0) * np.abs(_p.get("across", n)) / 127.0 * FINE
     total = np.concatenate([np.zeros((RAYS, 1)), np.cumsum(weight, 1)], 1)
@@ -47,7 +46,8 @@ def slice_numbers(job):
     third = np.minimum((s.at[out[:, 0]] / np.maximum(np.nan_to_num(edge[s.ray[out[:, 0]] // EVERY], nan=1e9), 1) * 3).astype(int), 2)
     each = [float(np.median((heavy[out[:, 1]] - heavy[out[:, 0]])[one & (third == k)])) if (one & (third == k)).sum() > 50 else np.nan for k in range(3)]
     mass = float(np.median((heavy[out[:, 1]] - heavy[out[:, 0]])[one])) if mass is None else mass
-    by_weight = turns.solve(s, sense, heavy / mass + 0.5)[0]  # half of a sheet lies inside its own middle
+    x, cost = turns.solve(s, sense, heavy / mass)
+    by_weight = turns.solve(s, sense, heavy / mass + 0.5, by_weight=True)[0]  # half of a sheet lies inside its own middle
     got, other = {"ray": s.ray, "r": s.at, "x": x}, {"ray": s.ray, "r": s.at, "x": by_weight}
     rows = np.arange(RAYS)
     reach = np.nan_to_num(at_sheet)
