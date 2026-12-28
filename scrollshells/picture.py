@@ -43,6 +43,9 @@ def slice_picture(scroll, ct, z, centre, shells, corner=None, step=1):
     low = [int(z // step), int(corner[0] // step), int(corner[1] // step)]
     image = level.read(low, [low[0] + 1, low[1] + shape[0], low[2] + shape[1]])[0].astype(float)
     dark, light = np.percentile(image[image > 0], [2, 99.6]) if (image > 0).any() else (0, 1)
+    while max(image.shape) > SIDE:  # never more than 500 pixels
+        image = image[:image.shape[0] // 2 * 2, :image.shape[1] // 2 * 2].reshape(image.shape[0] // 2, 2, -1, 2).mean((1, 3))
+        step, low = step * 2, [low[0], low[1] // 2, low[2] // 2]
     rgb = np.repeat(np.clip((image - dark) / (light - dark), 0, 1)[..., None], 3, -1)
     for r, colour in shells:
         y, x = curve(r, centre)
