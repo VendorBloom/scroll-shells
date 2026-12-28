@@ -49,6 +49,9 @@ class Slice:
         self.slope = np.where(np.abs(a) > 0.25, -t / np.where(np.abs(a) > 0.25, a, 1), 0.0).clip(-2.5, 2.5)
         self.level = self.density(self.ray, self.at)
         self.angle = (self.ray + 0.5) * TURN / SHEET_RAYS
+        i = np.flatnonzero(np.diff(self.ray) == 0)
+        self.next = np.column_stack([i, i + 1])
+        self.pairs = self.around()
 
     def density(self, ray, at):
         """Windings from the centre to a place on a ray, by adding up the density."""
@@ -94,24 +97,24 @@ class Slice:
         return pairs, self.ray[pairs[:, 1]] < self.ray[pairs[:, 0]]
 
     def outwards(self):
-        """Links to the next sheet on the same ray: pairs, windings between them, and how clear that number is."""
-        i = np.flatnonzero(np.diff(self.ray) == 0)
-        between = self.level[i + 1] - self.level[i]
+        """For the links to the next sheet on the same ray: whole windings between the two, and how clear that number is."""
+        between = self.level[self.next[:, 1]] - self.level[self.next[:, 0]]
         whole = np.maximum(np.rint(between), 0)
-        clear = 1 - 2 * np.abs(between - whole).clip(0, 0.45)
-        return np.column_stack([i, i + 1]), whole, clear
+        return whole, 1 - 2 * np.abs(between - whole).clip(0, 0.45)
 
 
-def settle(count, pairs, steps, weight, centre, target, pull, rounds=14, start=None):
-    """Numbers x with the least sum of weight * |x[j] - x[i] - step| + pull * |x[c] - target| (repeated least squares)."""
+def settle(count, pairs, steps, weight, centre, target, pull, mild=None, rounds=14, start=None):
+    """Numbers x with the least sum of weight * |x[j] - x[i] - step| + pull * |x[c] - target| (repeated least squares).
+    `mild`: for each link the size of disagreement up to which it counts by its square, as for measured steps."""
     x = np.zeros(count) if start is None else start.copy()
     a, b = pairs[:, 0], pairs[:, 1]
+    mild = np.zeros(len(pairs)) if mild is None else mild
     soft = 1.0
     for turn in range(rounds):
         if turn == 0 and start is None:
             w, v = weight, pull
         else:
-            w = weight / np.maximum(np.abs(x[b] - x[a] - steps), soft)
+            w = weight / np.maximum(np.abs(x[b] - x[a] - steps), np.maximum(soft, mild))
             v = pull / np.maximum(np.abs(x[centre] - target), soft)
         diagonal = np.bincount(a, w, count) + np.bincount(b, w, count) + np.bincount(centre, v, count) + 1e-9
         side = np.bincount(b, w * steps, count) - np.bincount(a, w * steps, count) + np.bincount(centre, v * target, count)
@@ -127,21 +130,28 @@ def settle(count, pairs, steps, weight, centre, target, pull, rounds=14, start=N
     return x, cost
 
 
-def settled(s, sense, pairs, steps, same=1.0, following=0.12, pull=0.02):
-    """Numbers for the runs of a slice from its links; see `solve`."""
-    out, whole, clear = s.outwards()
+def settled(s, sense, steps, whole, clear, start, same=1.0, following=0.12, pull=0.02, mild=0.0):
+    """Numbers for the runs of a slice. steps: along the links around; whole: along the links outwards, clear: how much
+    those count; start: windings between the centre and the first sheet of each ray."""
+    pairs, crossing = s.pairs
     first = np.flatnonzero(np.append(True, np.diff(s.ray) != 0))
-    links = np.concatenate([pairs, out])
+    links = np.concatenate([pairs, s.next])
     weight = np.concatenate([np.full(len(pairs), same), following * clear])
+    soft = np.concatenate([np.zeros(len(pairs)), np.full(len(whole), mild)])
     return settle(len(s.ray), links, np.concatenate([steps, whole]), weight, first,
-                  s.level[first] - sense * s.angle[first] / TURN, np.full(len(first), pull))
+                  start[first] - sense * s.angle[first] / TURN, np.full(len(first), pull), soft)
 
 
-def solve(s, sense):
+def solve(s, sense, heavy=None):
     """Winding numbers of all sheets of a slice, for sheets that move outwards (+1) or inwards (-1) as the angle grows.
 
     The number of a sheet at angle a counts the windings from the centre; it grows by sense * a / 360 degrees on the
-    way around, like the numbers of the published fits. Returns the numbers and the sum of disagreements per sheet."""
-    pairs, crossing = s.around()
-    x, cost = settled(s, sense, pairs, np.where(crossing, float(sense), 0.0))
-    return x + sense * s.angle / TURN, cost / len(s.ray), len(pairs)
+    way around, like the numbers of the published fits. Without `heavy` the steps between neighbouring sheets are whole
+    numbers. With it (windings from the centre to every run after another measure, such as the weight of the papyrus
+    in between) they are what that measure says. Returns the numbers and the sum of disagreements."""
+    steps = np.where(s.pairs[1], float(sense), 0.0)
+    if heavy is None:
+        x, cost = settled(s, sense, steps, *s.outwards(), s.level)
+    else:
+        x, cost = settled(s, sense, steps, heavy[s.next[:, 1]] - heavy[s.next[:, 0]], np.ones(len(s.next)), heavy, mild=0.5)
+    return x + sense * s.angle / TURN, cost
