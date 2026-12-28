@@ -34,7 +34,7 @@ def curve(r, centre, many=12):
 
 def slice_picture(scroll, ct, z, centre, shells, corner=None, step=1):
     """The CT of slice z at one value per `step` voxels, `shells`: (row of radii, colour). corner: top left, or the whole slice."""
-    level = ct[scroll.level + int(np.log2(step))]
+    level = ct[scroll.level + int(np.log2(step))]  # each level halves the one before
     if corner is None:
         corner = (0, 0)
         shape = level.shape[1:]
@@ -56,7 +56,7 @@ def pictures(name, z, centre, rows, out, where=(0.3, 0.55, 0.8)):
 
     s, small = published(name), 8
     ct = ct_levels(s)
-    while max(s.shape[1:]) / small > 512:
+    while max(s.shape[1:]) / small > 512 and s.level + int(np.log2(small)) + 1 < len(ct):
         small *= 2
     os.makedirs(out, exist_ok=True)
     for part in where:
