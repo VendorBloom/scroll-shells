@@ -1,21 +1,26 @@
-"""Command line: python -m scrollshells sample SCROLL"""
+"""Command line.
+
+python -m scrollshells sample SCROLL     read a scroll along rays from its centre line (kept in cache/SCROLL)
+python -m scrollshells measure SCROLL    shell and winding numbers, checked against published ones where there are any"""
 
 import argparse
 import os
 
-from . import sample
+from . import report, sample
 
 
 def main():
-    p = argparse.ArgumentParser(prog="scrollshells")
+    p = argparse.ArgumentParser(prog="scrollshells", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = p.add_subparsers(dest="what", required=True)
-    a = sub.add_parser("sample", help="read a scroll along rays from its centre line")
-    a.add_argument("scroll")
-    a.add_argument("--cache", default="cache")
+    for name in ("sample", "measure"):
+        a = sub.add_parser(name)
+        a.add_argument("scroll")
+        a.add_argument("--cache", default="cache")
+        a.add_argument("--out", default="out")
+        a.add_argument("--every", type=int, default=1, help="use every n-th slice only")
     args = p.parse_args()
     folder = os.path.join(args.cache, args.scroll)
-    if args.what == "sample":
-        if not os.path.exists(os.path.join(folder, "polar.npz")):
-            sample.sample(args.scroll, folder)
-        got = sample.Polar(folder)
-        print(got.name, len(got.z), "slices", got.reach, got.unit)
+    if not os.path.exists(os.path.join(folder, "polar.npz")):
+        sample.sample(args.scroll, folder)
+    if args.what == "measure":
+        report.study(args.scroll, folder, os.path.join(args.out, args.scroll), args.every)

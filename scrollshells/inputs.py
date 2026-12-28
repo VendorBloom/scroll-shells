@@ -129,14 +129,19 @@ def ct_levels(scroll):
     return open_levels(BUCKET + scroll.ct)
 
 
-def read_slices(level, zs):
-    """Whole slices of an array, by reading only the chunks they need."""
+def read_slices(level, zs, wanted=None):
+    """Whole slices of an array, by reading only the chunks they need. `wanted`: a coarser picture of the slice that is
+    zero where nothing is of interest; chunks that lie there altogether are left out."""
     zs = np.asarray(zs, int)
     _, ny, nx = level.shape
     cz, cy, cx = level.chunk
     out = np.zeros((len(zs), ny, nx), np.uint8)
     good = (zs >= 0) & (zs < level.shape[0])
-    jobs = [(int(k), j, i) for k in np.unique(zs[good] // cz) for j in range(-(-ny // cy)) for i in range(-(-nx // cx))]
+    grid = [(j, i) for j in range(-(-ny // cy)) for i in range(-(-nx // cx))]
+    if wanted is not None:
+        sy, sx = wanted.shape[0] / ny, wanted.shape[1] / nx
+        grid = [(j, i) for j, i in grid if wanted[int(j * cy * sy):int((j + 1) * cy * sy) + 1, int(i * cx * sx):int((i + 1) * cx * sx) + 1].any()]
+    jobs = [(int(k), j, i) for k in np.unique(zs[good] // cz) for j, i in grid]
 
     def one(index):
         data = level._chunk(index)
