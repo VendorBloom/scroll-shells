@@ -20,12 +20,12 @@ class MadeUp:
 
     windings: turns of the sheet; sense +1: the sheet moves outwards as the angle grows; squeeze: how much flatter
     one side is; split: share of the inner sheets that have come apart into two leaves; missing: share of the sheets the prediction misses, in patches; low: factor on the density;
-    lost: outer turns broken off over a third of the circle; crumb: a loose piece outside."""
+    off: how far (y, x) the centre line misses the heart; lost: outer turns broken off over a third of the circle; crumb: a loose piece outside."""
 
     um, level, unit, name, volume, axis_from = 9.362, 0, 0.001, "made-up", "none", "exact"
 
     def __init__(self, windings=40, pitch=13.0, sense=1, squeeze=0.3, missing=0.1, low=1.0, lost=0, split=0.0, crumb=True, slices=2,
-                 thick=8.0, seed=0, blur=3.0):
+                 thick=8.0, seed=0, blur=3.0, off=(0.0, 0.0)):
         rng = np.random.default_rng(seed)
         self.windings, self.sense, self.lost = windings, sense, lost
         half = int(windings * pitch * (1 + squeeze) * 1.12 + 60) // 8 * 8
@@ -84,7 +84,7 @@ class MadeUp:
             density = np.where(small(ct) > 0, np.clip(small(np.where(leaves, 1.7, 1) * dense) * low * 1000 * rng.normal(1, 0.1, flip.shape), 1, 255), 0)
             planes = {"sheet": sheet, "ct": small(ct), "grad_mag": density,
                       "nx": np.rint(128 + 127 * ux * flip), "ny": np.rint(128 + 127 * uy * flip)}
-            self.parts.append(polar(planes, self.centre[n], self.reach))
+            self.parts.append(polar(planes, self.centre[n] + np.asarray(off), self.reach))
             t = (np.arange(720) + 0.5) * np.pi / 360
             f = 1 + squeeze * np.cos(2 * (t - 0.7 - 0.02 * n)) + bumps[(t * 7200 / (2 * np.pi)).astype(int)]
             end = np.full(720, float(windings))

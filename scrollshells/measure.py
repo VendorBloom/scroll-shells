@@ -7,6 +7,7 @@ import os
 from concurrent.futures import ProcessPoolExecutor
 
 import numpy as np
+from scipy import ndimage
 
 from . import shell, turns
 from .sample import FINE, RAYS, SHEET_RAYS, Polar
@@ -20,12 +21,16 @@ def _open(folder):
     _p = Polar(folder) if isinstance(folder, str) else folder
 
 
-def vote(n):
-    """Which way the sheets of slice n go: how many sheets fit better going around outwards (+1) than inwards (-1)."""
-    s = turns.Slice(_p, n)
+def vote(job):
+    """Which way the sheets of a slice go: how many sheets fit better going around outwards (+1) than inwards (-1)."""
+    s = turns.Slice(_p, *job)
     if len(s.ray) < 500:
         return np.nan
     return (turns.solve(s, -1)[1] - turns.solve(s, 1)[1]) / 2
+
+
+def heart(n):
+    return turns.heart(_p, n)
 
 
 def swirl(job):
@@ -48,13 +53,13 @@ def around(pool, rows, edge, zones=((0.2, 0.45), (0.45, 0.7), (0.7, 0.92))):
 
 def slice_numbers(job):
     """Shell radius and winding numbers of one slice."""
-    n, edge, sense, air, mass, places = job
-    s = turns.Slice(_p, n)
+    n, edge, sense, air, mass, places, middle = job
+    s = turns.Slice(_p, n, middle)
     if len(s.ray) < 500:
         return None
     at_sheet = shell.to_sheet(edge, s.ray, s.at, shell.lengths(len(s.ray), s.pairs[0]))
     ct = _p.get("ct", n).astype(np.float32)
-    weight = np.where(ct > 0, ct - air, 0) * np.abs(_p.get("across", n)) / 127.0 * FINE
+    weight = np.where(ct > 0, ct - air, 0) * s.way * FINE
     total = np.concatenate([np.zeros((RAYS, 1)), np.cumsum(weight, 1)], 1)
     cell = np.clip(s.at / FINE, 0, total.shape[1] - 1.001)
     low, row = cell.astype(int), s.ray // EVERY
@@ -65,16 +70,17 @@ def slice_numbers(job):
     each = [float(np.median((heavy[out[:, 1]] - heavy[out[:, 0]])[one & (third == k)])) if (one & (third == k)).sum() > 50 else np.nan for k in range(3)]
     mass = float(np.median((heavy[out[:, 1]] - heavy[out[:, 0]])[one])) if mass is None else mass
     x, cost = turns.solve(s, sense, heavy / mass)
-    by_weight = turns.solve(s, sense, heavy / mass + 0.5, by_weight=True)[0]  # half of a sheet lies inside its own middle
+    begin = 0.5 - float(np.median(total[s.towards, s.near])) / mass  # half of a sheet lies inside its own middle
+    by_weight = turns.solve(s, sense, heavy / mass + begin, by_weight=True)[0]
     got, other = {"ray": s.ray, "r": s.at, "x": x}, {"ray": s.ray, "r": s.at, "x": by_weight}
     rows = np.arange(RAYS)
     reach = np.nan_to_num(at_sheet)
     line = lambda table, row, r: table[row, np.clip((r / FINE).astype(int), 0, table.shape[1] - 1)]
     here = {"n": n, "at": at_sheet, "cost": cost, "each": each, "sheets": len(s.ray), "number": number_at(got, rows, at_sheet), "weighed": number_at(other, rows, at_sheet),
-            "density": np.where(reach > 0, line(s.sum, rows, reach), np.nan), "weight": np.where(reach > 0, line(total, rows, reach) / mass + 0.5, np.nan)}
+            "density": np.where(reach > 0, line(s.sum, rows, reach), np.nan), "weight": np.where(reach > 0, line(total, rows, reach) / mass + begin, np.nan)}
     if places is not None and len(places):
         row, r = places[:, 0].astype(int), places[:, 1]
-        here["places"] = np.column_stack([number_at(got, row, r), number_at(other, row, r), line(s.sum, row, r), line(total, row, r) / mass + 0.5])
+        here["places"] = np.column_stack([number_at(got, row, r), number_at(other, row, r), line(s.sum, row, r), line(total, row, r) / mass + begin])
     return here
 
 
@@ -124,21 +130,24 @@ def measure(folder, out, places=None, every=1, workers=4, say=print):
     where, table = near_slices(p, places) if places is not None and len(places) else (np.zeros(0, int), None)
     with ProcessPoolExecutor(workers, initializer=_open, initargs=(folder,)) as pool:
         some = np.linspace(0, len(p.z) - 1, 48).astype(int)[2:-2]
-        votes = np.array(list(pool.map(vote, some)))
+        middle = np.array(list(pool.map(heart, range(len(p.z)), chunksize=8)))
+        middle = np.stack([ndimage.median_filter(middle[:, k], 9, mode="nearest") for k in (0, 1)], -1)
+        say(f"  heart of the scroll beside the centre line by {np.median(np.hypot(*middle.T)):.0f} voxels (median), {np.quantile(np.hypot(*middle.T), 0.9):.0f} (90 %)")
+        votes = np.array(list(pool.map(vote, [(n, middle[n]) for n in some])))
         votes = votes[np.isfinite(votes)]
         sense = 1 if votes.sum() > 0 else -1
         sure = abs(votes.sum()) / max(np.sqrt((votes**2).sum()), 1e-9)
         say(f"  air {air:.0f}, sense {sense:+d}: {np.mean(np.sign(votes) == sense):.0%} of {len(votes)} slices, {votes.mean():+.1f} sheets a slice, {sure:.1f} deviations", flush=True)
-        each = np.array([g["each"] for g in pool.map(slice_numbers, [(int(n), edge[n], sense, air, None, None) for n in some[::2]]) if g])
+        each = np.array([g["each"] for g in pool.map(slice_numbers, [(int(n), edge[n], sense, air, None, None, middle[n]) for n in some[::2]]) if g])
         mass = float(np.nanmedian(each[:, 1]))
-        jobs = [(int(n), edge[n], sense, air, mass, table[where == n, :2] if table is not None else None) for n in use]
+        jobs = [(int(n), edge[n], sense, air, mass, table[where == n, :2] if table is not None else None, middle[n]) for n in use]
         got = [g for g in pool.map(slice_numbers, jobs, chunksize=2) if g]
     rows = np.array([g["n"] for g in got])
     at, number, weighed, density, weight = (np.stack([g[k] for g in got]) for k in ("at", "number", "weighed", "density", "weight"))
     each = np.array([g["each"] for g in got])
     kept = shell.clean(at)
     os.makedirs(out, exist_ok=True)
-    np.savez_compressed(os.path.join(out, "measure.npz"), z=p.z[rows], centre=p.centre[rows], shell=kept.astype(np.float32), raw=at.astype(np.float32),
+    np.savez_compressed(os.path.join(out, "measure.npz"), heart=middle[rows], z=p.z[rows], centre=p.centre[rows], shell=kept.astype(np.float32), raw=at.astype(np.float32),
                         edge=edge[rows].astype(np.float32), mask=mask[rows].astype(np.float32), number=number.astype(np.float32),
                         weighed=weighed.astype(np.float32), density=density.astype(np.float32), weight=weight.astype(np.float32), each=each, mass=mass, sense=sense, votes=votes,
                         cost=[g["cost"] for g in got], um=p.um, name=p.name, volume=p.volume, shape=p.shape, axis=p.axis)

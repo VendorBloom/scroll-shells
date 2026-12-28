@@ -34,16 +34,48 @@ def runs(p, n, least=2):
     return ray[good], at[good], (last - first)[good]
 
 
-class Slice:
-    """The sheets of one slice with their links."""
+def heart(p, n, reach=200.0, rounds=12, soft=150.0):
+    """The point the innermost sheets of slice n turn around, as (y, x) from the given centre line: where the lines along
+    their normals come closest to meeting. Centre lines drawn by hand can miss it by several windings."""
+    across, along = p.get("across", n) / 127.0, p.get("along", n) / 127.0
+    r = (np.arange(across.shape[1]) + 0.5) * FINE
+    keep = r < 2 * reach
+    across, along, r = across[:, keep], along[:, keep], r[keep]
+    a = ((np.arange(RAYS) + 0.5) * TURN / RAYS)[:, None]
+    y, x = np.sin(a) * r, np.cos(a) * r
+    ny, nx = across * np.sin(a) + along * np.cos(a), across * np.cos(a) - along * np.sin(a)
+    weight = p.get("density", n)[:, keep] * r * (across**2 + along**2 > 0.25)
+    at = np.zeros(2)
+    for turn in range(rounds):
+        miss = (at[0] - y) * nx - (at[1] - x) * ny  # how far the normal line passes the point
+        near = np.hypot(y - at[0], x - at[1])
+        w = weight * (near < reach) / (1 + (miss / soft) ** 2) / (near + 30)
+        m = np.array([[(w * nx * nx).sum(), -(w * nx * ny).sum()], [-(w * nx * ny).sum(), (w * ny * ny).sum()]])
+        side = np.array([(w * nx * (nx * y - ny * x)).sum(), -(w * ny * (nx * y - ny * x)).sum()])
+        if not np.isfinite(m).all() or np.linalg.cond(m) > 1e4:
+            return np.zeros(2)
+        at = np.linalg.solve(m, side)
+        at *= min(1, 0.8 * reach / max(np.hypot(*at), 1e-9))
+    return at
 
-    def __init__(self, p, n):
+
+class Slice:
+    """The sheets of one slice with their links. `at`: the point its sheets turn around, from the centre line."""
+
+    def __init__(self, p, n, heart=(0.0, 0.0)):
         self.ray, self.at, self.length = runs(p, n)
         coarse, cell = self.ray // (SHEET_RAYS // RAYS), np.minimum(self.at / FINE, p.reach // FINE - 1).astype(int)
         across, along = p.get("across", n) / 127.0, p.get("along", n) / 127.0
-        per = p.get("density", n) * p.unit * np.abs(across) * FINE  # windings per cell of a ray
-        self.known = p.get("density", n) > 0
-        self.sum = np.concatenate([np.zeros((RAYS, 1)), np.cumsum(per, 1)], 1)
+        # Away from the heart of the scroll the numbers grow, towards it they fall.
+        b, r = ((np.arange(RAYS) + 0.5) * TURN / RAYS)[:, None], (np.arange(across.shape[1]) + 0.5) * FINE
+        out, side = r - heart[0] * np.sin(b) - heart[1] * np.cos(b), heart[1] * np.sin(b) - heart[0] * np.cos(b)
+        self.way = across * np.sign(across * out + along * side)
+        self.sum = np.concatenate([np.zeros((RAYS, 1)), np.cumsum(p.get("density", n) * p.unit * self.way * FINE, 1)], 1)
+        far = np.hypot(*heart)
+        towards = np.arange(-15, 16) + int(np.mod(np.arctan2(heart[0], heart[1]), TURN) / TURN * RAYS)
+        self.towards, self.near = towards % RAYS, int(far / FINE)
+        self.start = -float(np.median(self.sum[self.towards, self.near]))  # windings between the heart and the centre line
+        self.sum = self.sum + self.start
         a, t = across[coarse, cell], along[coarse, cell]
         self.square = np.abs(a)
         self.slope = np.where(np.abs(a) > 0.25, -t / np.where(np.abs(a) > 0.25, a, 1), 0.0).clip(-2.5, 2.5)
@@ -123,10 +155,10 @@ class Slice:
         papyrus for the step the density asks for, the two may be leaves of one split sheet: then the step hardly counts,
         and what decides is whether the two join elsewhere."""
         between = self.level[self.next[:, 1]] - self.level[self.next[:, 0]]
-        whole = np.maximum(np.rint(between), 0)
+        whole = np.rint(between)
         clear = 1 - 2 * np.abs(between - whole).clip(0, 0.45)
         if heavy is not None:
-            clear = clear * np.clip((heavy[self.next[:, 1]] - heavy[self.next[:, 0]]) / np.maximum(whole, 1) * 2.5 - 1, 0.1, 1)
+            clear = clear * np.clip(np.abs(heavy[self.next[:, 1]] - heavy[self.next[:, 0]]) / np.maximum(np.abs(whole), 1) * 2.5 - 1, 0.1, 1)
         return whole, clear
 
 
