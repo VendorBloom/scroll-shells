@@ -53,11 +53,14 @@ def around(pool, rows, edge, zones=((0.2, 0.45), (0.45, 0.7), (0.7, 0.92))):
 
 def slice_numbers(job):
     """Shell radius and winding numbers of one slice."""
-    n, edge, sense, air, mass, places, middle = job
+    n, edge, sense, air, mass, places, middle, count = job
     s = turns.Slice(_p, n, middle)
     if len(s.ray) < 500:
         return None
     at_sheet = shell.to_sheet(edge, s.ray, s.at, shell.lengths(len(s.ray), s.pairs[0]))
+    if not count:  # the shell only
+        none = np.full(RAYS, np.nan)
+        return {"n": n, "at": at_sheet, "cost": np.nan, "each": [np.nan] * 3, "sheets": len(s.ray)} | dict.fromkeys(("number", "weighed", "density", "weight"), none)
     ct = _p.get("ct", n).astype(np.float32)
     weight = np.where(ct > 0, ct - air, 0) * s.way * FINE
     total = np.concatenate([np.zeros((RAYS, 1)), np.cumsum(weight, 1)], 1)
@@ -109,7 +112,7 @@ def near_slices(p, points):
 
 
 def measure(folder, out, places=None, every=1, workers=4, say=print):
-    """Shell and winding numbers of a scroll. Writes measure.npz and returns what a report needs."""
+    """The shell of a scroll on all slices, the winding numbers on every n-th. Writes measure.npz and returns what a report needs."""
     _open(folder)
     p = _p
     edge, mask, threshold = shell.outline(p)
@@ -126,7 +129,6 @@ def measure(folder, out, places=None, every=1, workers=4, say=print):
     if dark[0].sum() < 5000:
         air = within
     say(f"  brightness of air outside {air:.0f}, commonest dark value inside {within:.0f}")
-    use = np.arange(0, len(p.z), every)
     where, table = near_slices(p, places) if places is not None and len(places) else (np.zeros(0, int), None)
     with ProcessPoolExecutor(workers, initializer=_open, initargs=(folder,)) as pool:
         some = np.linspace(0, len(p.z) - 1, 48).astype(int)[2:-2]
@@ -138,9 +140,9 @@ def measure(folder, out, places=None, every=1, workers=4, say=print):
         sense = 1 if votes.sum() > 0 else -1
         sure = abs(votes.sum()) / max(np.sqrt((votes**2).sum()), 1e-9)
         say(f"  air {air:.0f}, sense {sense:+d}: {np.mean(np.sign(votes) == sense):.0%} of {len(votes)} slices, {votes.mean():+.1f} sheets a slice, {sure:.1f} deviations", flush=True)
-        each = np.array([g["each"] for g in pool.map(slice_numbers, [(int(n), edge[n], sense, air, None, None, middle[n]) for n in some[::2]]) if g])
+        each = np.array([g["each"] for g in pool.map(slice_numbers, [(int(n), edge[n], sense, air, None, None, middle[n], True) for n in some[::2]]) if g])
         mass = float(np.nanmedian(each[:, 1]))
-        jobs = [(int(n), edge[n], sense, air, mass, table[where == n, :2] if table is not None else None, middle[n]) for n in use]
+        jobs = [(int(n), edge[n], sense, air, mass, table[where == n, :2] if table is not None and n % every == 0 else None, middle[n], n % every == 0) for n in range(len(p.z))]
         got = [g for g in pool.map(slice_numbers, jobs, chunksize=2) if g]
     rows = np.array([g["n"] for g in got])
     at, number, weighed, density, weight = (np.stack([g[k] for g in got]) for k in ("at", "number", "weighed", "density", "weight"))
@@ -153,6 +155,6 @@ def measure(folder, out, places=None, every=1, workers=4, say=print):
                         cost=[g["cost"] for g in got], um=p.um, name=p.name, volume=p.volume, shape=p.shape, axis=p.axis)
     seen = [(g["n"], g["places"]) for g in got if "places" in g]
     check = np.concatenate([np.column_stack([table[where == n], v, np.full(len(v), p.z[n])]) for n, v in seen]) if seen else None
-    say(f"  mass of one winding, inner middle outer third: {np.nanmedian(each, 0).round(0)}, disagreement per sheet {np.median([g['cost'] / g['sheets'] for g in got]):.4f}")
+    say(f"  mass of one winding, inner middle outer third: {np.nanmedian(each, 0).round(0)}, disagreement per sheet {np.nanmedian([g['cost'] / g['sheets'] for g in got]):.4f}")
     return {"p": p, "sense": sense, "shell": kept, "raw": at, "edge": edge[rows], "mask": mask[rows], "number": number, "weighed": weighed,
-            "density": density, "weight": weight, "rows": rows, "check": check, "votes": votes, "sure": sure}
+            "density": density, "weight": weight, "rows": rows, "check": check, "votes": votes, "sure": sure, "counted": rows % every == 0}

@@ -17,6 +17,26 @@ def spread(v, digits=2):
     return {"count": len(v)} | ({k: round(float(q), digits) for k, q in zip(("p10", "median", "p90"), np.quantile(v, [0.1, 0.5, 0.9]))} if len(v) else {})
 
 
+def scroll_count(z, shell, number, share=(0.15, 0.85), wide=2.5):
+    """One number for a scroll: the winding on which most of its outside lies, between 15 and 85 % of its height.
+
+    The ends are left out: there rays run through torn and tilted sheets. The numbers are first smoothed over five slices
+    and seven degrees. Returns the number, and the share of the outside within five windings of it."""
+    from .shell import smooth_median
+
+    w = smooth_median(np.where(np.isfinite(shell), number, np.nan), (5, 15))
+    low, high = np.quantile(z, share)
+    v = w[(z >= low) & (z <= high)]
+    v = v[np.isfinite(v)]
+    if len(v) < 1000:
+        return np.nan, 0.0
+    grid = np.arange(0, 400, 0.25)
+    count = np.histogram(v, np.append(grid, 400))[0]
+    k = np.exp(-0.5 * (np.arange(-40, 41) * 0.25 / wide) ** 2)
+    top = float(grid[np.argmax(np.convolve(count, k, "same"))])
+    return top, float(np.mean(np.abs(v - top) <= 5))
+
+
 def against_anchors(check, sense, kind):
     """Our three counts against numbers set by hand, by winding. check: cell, r, angle, theirs, sheet number, weighed, density, weight, z."""
     angle, theirs = check[:, 2], check[:, 3]
@@ -59,8 +79,11 @@ def study(name, folder, out, every=1, draw=True):
     facts = {"scroll": name, "volume": p.volume, "sense": got["sense"], "sense_votes": round(float(np.mean(np.sign(got["votes"]) == got["sense"])), 3),
              "slices": len(rows), "shell_filled": round(float(np.isfinite(got["shell"]).mean()), 3),
              "sense_deviations": round(float(got["sure"]), 1), "number": spread(got["number"]), "weighed": spread(got["weighed"]), "density": spread(got["density"]), "weight": spread(got["weight"]),
-             "by_height": [[int(p.z[rows[k]])] + [round(float(np.nanmedian(got[w][k:k + 12])), 1) for w in ("number", "weighed", "density", "weight", "shell")]
-                           for k in range(0, len(rows), 12)]}
+             "by_height": [[int(p.z[rows[k]])] + [round(float(np.nanmedian(got[w][k:k + 24])), 1) for w in ("number", "weighed", "density", "weight", "shell")]
+                           for k in range(0, len(rows), 24)]}
+    c = got["counted"]
+    for what in ("number", "weighed", "density"):
+        facts[f"count_{what}"] = [round(v, 2) for v in scroll_count(p.z[rows][c], got["shell"][c], got[what][c])]
     if got["check"] is not None:
         facts["anchors"] = against_anchors(got["check"], got["sense"], kind)
         np.savez_compressed(os.path.join(out, "anchors.npz"), check=got["check"].astype(np.float32))
@@ -71,6 +94,8 @@ def study(name, folder, out, every=1, draw=True):
             d = got[what] - t
             facts[f"{what}_minus_published"] = spread(d, 1) | {"median_abs": round(float(np.nanmedian(np.abs(d))), 1), "within_15": round(float(np.nanmean(np.abs(d[np.isfinite(d)]) < 15)), 3)}
         np.savez_compressed(os.path.join(out, "published_shell.npz"), r=t.astype(np.float32))
+        close = np.abs(got["shell"] - t) < 15
+        facts["number_at_published_shell"] = {w: spread(got[w][close]) for w in ("number", "weighed", "density")}
     else:
         t = None
     with open(os.path.join(out, "facts.json"), "w") as f:

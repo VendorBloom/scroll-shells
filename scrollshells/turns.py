@@ -52,9 +52,10 @@ def heart(p, n, reach=200.0, rounds=12, soft=150.0):
         w = weight * (near < reach) / (1 + (miss / soft) ** 2) / (near + 30)
         m = np.array([[(w * nx * nx).sum(), -(w * nx * ny).sum()], [-(w * nx * ny).sum(), (w * ny * ny).sum()]])
         side = np.array([(w * nx * (nx * y - ny * x)).sum(), -(w * ny * (nx * y - ny * x)).sum()])
-        if not np.isfinite(m).all() or np.linalg.cond(m) > 1e4:
+        if not np.isfinite(m).all() or np.trace(m) <= 0:
             return np.zeros(2)
-        at = np.linalg.solve(m, side)
+        # In a flattened core the point can slide along the sheets, which changes no number: hold it near the centre line.
+        at = np.linalg.solve(m + 0.03 * np.trace(m) * np.eye(2), side)
         at *= min(1, 0.8 * reach / max(np.hypot(*at), 1e-9))
     return at
 

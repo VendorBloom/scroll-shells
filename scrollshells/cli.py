@@ -18,7 +18,7 @@ def main():
         a.add_argument("scroll")
         a.add_argument("--cache", default="cache")
         a.add_argument("--out", default="out")
-        a.add_argument("--every", type=int, default=1, help="use every n-th slice only")
+        a.add_argument("--every", type=int, default=1, help="number the sheets on every n-th slice only (the shell uses all)")
     args = p.parse_args()
     folder = os.path.join(args.cache, args.scroll)
     if not os.path.exists(os.path.join(folder, "polar.npz")):
