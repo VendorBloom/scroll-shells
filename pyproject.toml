@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scroll-shells"
+version = "0.1.0"
+description = "Outer shells and winding counts of Herculaneum scrolls from published predictions, without a graphics card"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = ["numpy", "scipy", "requests", "numcodecs", "tifffile", "imagecodecs", "vc-delta3d",
+                "scroll-frame-maps @ https://github.com/VendorBloom/scroll-frame-maps/archive/09c911f.zip"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+picture = ["matplotlib"]
+
+[project.scripts]
+scrollshells = "scrollshells.cli:main"
+
+[tool.setuptools]
+packages = ["scrollshells"]
